@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1D17"/>
+      <stop offset="55%" stop-color="#1A332A"/>
+      <stop offset="100%" stop-color="#7F301F"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="250" y1="360" x2="1450" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C9583E"/>
+      <stop offset="100%" stop-color="#8C3320"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="76%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#F7C78C" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#CE5F45" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A1D17" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#sun)"/>
+  <!-- Perspective clay court plane -->
+  <polygon points="180,900 580,390 1320,390 1600,720 1600,900" fill="url(#clay)" opacity="0.9"/>
+  <!-- Crisp perspective court lines -->
+  <g stroke="#F6F2EA" stroke-opacity="0.78" stroke-width="3">
+    <line x1="280" y1="900" x2="640" y2="410"/>
+    <line x1="1520" y1="900" x2="1240" y2="410"/>
+    <line x1="590" y1="470" x2="1285" y2="470"/>
+    <line x1="460" y1="650" x2="1410" y2="650"/>
+    <line x1="940" y1="470" x2="940" y2="900"/>
+  </g>
+  <!-- Net ribbon -->
+  <line x1="470" y1="535" x2="1380" y2="535" stroke="#F6F2EA" stroke-width="5" stroke-opacity="0.85"/>
+  <line x1="470" y1="538" x2="1380" y2="538" stroke="#081612" stroke-width="30" stroke-dasharray="10 10" stroke-opacity="0.35"/>
+  <!-- Glowing ball arc -->
+  <path d="M520 670 Q920 260 1240 475" stroke="#D4F238" stroke-width="3" stroke-dasharray="10 10" stroke-opacity="0.7"/>
+  <circle cx="1125" cy="402" r="14" fill="#D4F238"/>
+</svg>

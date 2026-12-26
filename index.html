@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Csapó Andrea — Teniszoktató | Egyéni és Kiscsoportos Teniszoktatás</title>
+  <meta name="description" content="Csapó Andrea teniszoktató bemutatkozó oldala. Személyre szabott egyéni, páros, kiscsoportos és junior teniszoktatás kezdőknek, újrakezdőknek és haladóknak." />
+
+  <!-- Preconnect & Google Fonts (teljes magyar latin-ext ékezet-támogatással: ő, ű) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom SVG Tennis Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23D4F238'/%3E%3Cpath d='M12 14 C26 24, 26 40, 12 50 M52 14 C38 24, 38 40, 52 50' fill='none' stroke='%230C1F19' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+
+  <!-- =========================================================
+       PRELOADER: "LOVE — ALL" COURT DRAW CURTAIN
+  ========================================================= -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__court" viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect class="court-draw" x="10" y="10" width="220" height="100" stroke="#F6F2EA" stroke-width="1.5" />
+        <line class="court-draw" x1="10" y1="24" x2="230" y2="24" stroke="#F6F2EA" stroke-width="1" stroke-opacity="0.7" />
+        <line class="court-draw" x1="10" y1="96" x2="230" y2="96" stroke="#F6F2EA" stroke-width="1" stroke-opacity="0.7" />
+        <line class="court-draw" x1="120" y1="4" x2="120" y2="116" stroke="#D4F238" stroke-width="2" />
+        <line class="court-draw" x1="65" y1="24" x2="65" y2="96" stroke="#F6F2EA" stroke-width="1" stroke-opacity="0.7" />
+        <line class="court-draw" x1="175" y1="24" x2="175" y2="96" stroke="#F6F2EA" stroke-width="1" stroke-opacity="0.7" />
+        <line class="court-draw" x1="65" y1="60" x2="175" y2="60" stroke="#F6F2EA" stroke-width="1" stroke-opacity="0.7" />
+        <circle class="preloader__ball" cx="42" cy="60" r="5" fill="#D4F238" />
+      </svg>
+      <div class="preloader__meta">
+        <span class="preloader__brand">CSAPÓ ANDREA</span>
+        <span class="preloader__score" id="preloaderScore">00 — 00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CUSTOM KINETIC CURSOR & SCROLL PROGRESS BASELINE
+  ========================================================= -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-ring__label" id="cursorLabel"></span>
+  </div>
+
+  <div class="scroll-track" aria-hidden="true">
+    <div class="scroll-track__fill" id="scrollFill">
+      <span class="scroll-track__ball"></span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__container">
+      <a href="#top" class="brand" data-cursor="KEZDŐLAP">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="1.5" />
+            <path d="M6.5 8.5C13.5 14 13.5 22 6.5 27.5" stroke="#D4F238" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M29.5 8.5C22.5 14 22.5 22 29.5 27.5" stroke="#D4F238" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">CSAPÓ ANDREA</span>
+          <span class="brand__role">TENISZOKTATÓ</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Fő navigáció">
+        <a href="#rolam" class="nav-link">Rólam</a>
+        <a href="#modszer" class="nav-link">Pályatérkép</a>
+        <a href="#edzesek" class="nav-link">Edzések</a>
+        <a href="#elmeny" class="nav-link">Folyamat</a>
+        <a href="#velemenyek" class="nav-link">Vélemények</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#kapcsolat" class="btn btn--nav magnetic" data-cursor="FOGLALÁS">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Próbaedzés</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menü megnyitása" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__inner">
+      <div class="mobile-drawer__tag">MENU · CSAPÓ ANDREA</div>
+      <nav class="mobile-drawer__nav">
+        <a href="#rolam" class="mobile-drawer__link"><span>01</span> Rólam</a>
+        <a href="#modszer" class="mobile-drawer__link"><span>02</span> Pályatérkép</a>
+        <a href="#edzesek" class="mobile-drawer__link"><span>03</span> Edzéstípusok</a>
+        <a href="#elmeny" class="mobile-drawer__link"><span>04</span> Első edzés</a>
+        <a href="#velemenyek" class="mobile-drawer__link"><span>05</span> Vélemények</a>
+        <a href="#kapcsolat" class="mobile-drawer__link mobile-drawer__link--accent"><span>06</span> Próbaedzés foglalás</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <span>Salak &amp; Kemény pálya · Egyéni &amp; Csoportos</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================= -->
+    <section class="hero" id="hero">
+      <!-- Background Photography with Parallax -->
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1751275061929-2f63fc96838c?auto=format&fit=crop&w=1920&q=85"
+          onerror="this.onerror=null;this.src='assets/hero-court.svg';"
+          alt="Aranyórában megvilágított salakos teniszpálya hálóval és fehér alapvonalakkal"
+          class="hero__img"
+          id="heroParallaxImg"
+        />
+        <div class="hero__overlay"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <!-- Interactive Canvas: Floating Clay Dust & Subtle Rally Arcs -->
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+      <!-- Architectural Court Geometry Lines -->
+      <svg class="hero__court-lines" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="72" y1="0" x2="72" y2="900" stroke="rgba(246,242,234,0.12)" stroke-width="1" />
+        <line x1="1368" y1="0" x2="1368" y2="900" stroke="rgba(246,242,234,0.12)" stroke-width="1" />
+        <line x1="0" y1="760" x2="1440" y2="760" stroke="rgba(246,242,234,0.14)" stroke-width="1" />
+        <line x1="720" y1="760" x2="720" y2="900" stroke="rgba(246,242,234,0.12)" stroke-width="1" />
+      </svg>
+
+      <div class="container hero__stage">
+        <div class="hero__content">
+          <div class="hero__eyebrow hero-animate" style="--delay: 0.08s">
+            <span class="pulse-dot"></span>
+            <span>TENISZOKTATÁS · EGYÉNI &amp; KISCSOPORTOS EDZÉSEK</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="line-mask"><span class="line-inner hero-animate" style="--delay: 0.18s">Az elegáns játék</span></span>
+            <span class="line-mask"><span class="line-inner hero-animate" style="--delay: 0.30s"><em>tudatos</em> alapokon.</span></span>
+          </h1>
+
+          <p class="hero__lead hero-animate" style="--delay: 0.44s">
+            <strong>Csapó Andrea</strong> vagyok, teniszoktató. Kezdőknek, újrakezdőknek és
+            haladóknak segítek tiszta technikával, jó ritmussal és valódi játékélménnyel
+            megszeretni — vagy új szintre emelni — a teniszt.
+          </p>
+
+          <div class="hero__cta-row hero-animate" style="--delay: 0.56s">
+            <a href="#kapcsolat" class="btn btn--primary magnetic" data-cursor="KEZDJÜK">
+              <span class="btn__text">Próbaedzés foglalása</span>
+              <span class="btn__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#edzesek" class="btn btn--ghost magnetic" data-cursor="PROGRAMOK">
+              <span>Edzéstípusok felfedezése</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Rotating Tennis Emblem (Interactive Rally Trigger) -->
+        <div class="hero-emblem-wrap hero-animate" style="--delay: 0.52s">
+          <button type="button" class="hero-emblem magnetic" id="heroEmblem" aria-label="Indíts tenisz labdamenet animációt" data-cursor="ÜTÉS!">
+            <svg class="hero-emblem__ring" viewBox="0 0 180 180" aria-hidden="true">
+              <defs>
+                <path id="emblemCircle" d="M 90, 90 m -68, 0 a 68,68 0 1,1 136,0 a 68,68 0 1,1 -136,0" />
+              </defs>
+              <text fill="rgba(246,242,234,0.85)" font-size="11.2" font-family="JetBrains Mono, monospace" letter-spacing="3.5">
+                <textPath href="#emblemCircle">CSAPÓ ANDREA · TENISZOKTATÓ · PRÓBAEDZÉS · </textPath>
+              </text>
+            </svg>
+            <span class="hero-emblem__core" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="22" fill="#D4F238" />
+                <path d="M9 11 C19 18, 19 30, 9 37 M39 11 C29 18, 29 30, 39 37" stroke="#0C1F19" stroke-width="2.8" stroke-linecap="round" />
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Scoreboard Info Strip -->
+      <div class="hero__scoreboard hero-animate" style="--delay: 0.68s">
+        <div class="container scoreboard__grid">
+          <div class="scoreboard__item">
+            <span class="scoreboard__code">01 / FÓKUSZ</span>
+            <span class="scoreboard__val">100% Személyre szabott figyelem</span>
+          </div>
+          <div class="scoreboard__item">
+            <span class="scoreboard__code">02 / BORÍTÁS</span>
+            <span class="scoreboard__val">Salak &amp; Fedett kemény pálya</span>
+          </div>
+          <div class="scoreboard__item">
+            <span class="scoreboard__code">03 / FELSZERELÉS</span>
+            <span class="scoreboard__val">Ütőt és labdát is biztosítok</span>
+          </div>
+          <a href="#rolam" class="scoreboard__scroll" aria-label="Görgess lejjebb" data-cursor="GÖRGESS">
+            <span class="bouncing-ball-wrap" aria-hidden="true">
+              <span class="bouncing-ball"></span>
+              <span class="bouncing-shadow"></span>
+            </span>
+            <span class="scoreboard__scroll-text">GÖRGESS</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         KINETIC TENNIS RIBBON / MARQUEE
+    ========================================================= -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon__track">
+        <div class="ribbon__group">
+          <span>TENYERES</span><i class="ribbon__ball"></i>
+          <span>FONÁK</span><i class="ribbon__ball"></i>
+          <span>SZERVA</span><i class="ribbon__ball"></i>
+          <span>LÁBMUNKA</span><i class="ribbon__ball"></i>
+          <span>RÖPTE</span><i class="ribbon__ball"></i>
+          <span>TAKTIKA</span><i class="ribbon__ball"></i>
+          <span>JÁTÉKÉLMÉNY</span><i class="ribbon__ball"></i>
+          <span>CSAPÓ ANDREA</span><i class="ribbon__ball"></i>
+        </div>
+        <div class="ribbon__group">
+          <span>TENYERES</span><i class="ribbon__ball"></i>
+          <span>FONÁK</span><i class="ribbon__ball"></i>
+          <span>SZERVA</span><i class="ribbon__ball"></i>
+          <span>LÁBMUNKA</span><i class="ribbon__ball"></i>
+          <span>RÖPTE</span><i class="ribbon__ball"></i>
+          <span>TAKTIKA</span><i class="ribbon__ball"></i>
+          <span>JÁTÉKÉLMÉNY</span><i class="ribbon__ball"></i>
+          <span>CSAPÓ ANDREA</span><i class="ribbon__ball"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         SECTION 1: RÓLAM (ABOUT)
+    ========================================================= -->
+    <section class="section section--cream about" id="rolam">
+      <div class="container about__grid">
+        <!-- Editorial Portrait Column -->
+        <div class="about__visual reveal">
+          <div class="portrait-frame" data-cursor="ANDREA">
+            <span class="portrait-frame__corner portrait-frame__corner--tl"></span>
+            <span class="portrait-frame__corner portrait-frame__corner--br"></span>
+            <div class="portrait-frame__mask">
+              <img
+                src="https://images.unsplash.com/photo-1712869456131-f20d945004cd?auto=format&fit=crop&w=1000&q=85"
+                onerror="this.onerror=null;this.src='assets/andrea-portrait.svg';"
+                alt="Csapó Andrea teniszoktató illusztrációs portréja teniszütővel a pályán"
+                class="portrait-frame__img parallax-img"
+                data-speed="0.08"
+              />
+            </div>
+            <div class="portrait-badge">
+              <span class="portrait-badge__dot"></span>
+              <div>
+                <strong>Csapó Andrea</strong>
+                <span>Okleveles teniszoktató</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__floating-card reveal" style="--reveal-delay: 0.2s">
+            <span class="mono-tag">FILOZÓFIA</span>
+            <p>„A jó edzés egyszerre ad magabiztos mozdulatokat és felszabadult örömöt.”</p>
+          </div>
+        </div>
+
+        <!-- Editorial Story Column -->
+        <div class="about__body">
+          <div class="section-tag reveal">
+            <span class="section-tag__num">SET 01</span>
+            <span class="section-tag__line"></span>
+            <span class="section-tag__label">BEMUTATKOZÁS</span>
+          </div>
+
+          <h2 class="section-title reveal">
+            A tenisz több mint technika — <em>ritmus, fókusz</em> és szabadság.
+          </h2>
+
+          <p class="about__lead reveal">
+            Hiszek abban, hogy kortól és előképzettségtől függetlenül bárki képes
+            élvezetes, magabiztos teniszt játszani, ha az alapok tiszta, érthető és
+            támogató módon épülnek fel.
+          </p>
+
+          <p class="about__text reveal">
+            Az óráimon nem sablonos gyakorlatokat ismétlünk: minden tanítványom
+            mozgásához, tempójához és céljaihoz igazítom a felépítést. Legyen szó az
+            első labdamenetek öröméről, egy stabilabb fonákról vagy tudatosabb
+            meccsjátékról, a cél mindig az, hogy minden alkalom után láthatóan
+            magabiztosabban lépj le a pályáról.
+          </p>
+
+          <!-- Animated Counters -->
+          <div class="stats-grid reveal">
+            <div class="stat-box">
+              <div class="stat-box__num">
+                <span class="counter" data-target="10">0</span><span class="stat-box__suffix">+</span>
+              </div>
+              <div class="stat-box__label">év pályán szerzett tapasztalat</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__num">
+                <span class="counter" data-target="60">0</span><span class="stat-box__suffix">p</span>
+              </div>
+              <div class="stat-box__label">intenzív, átgondolt edzések</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__num">
+                <span class="counter" data-target="100">0</span><span class="stat-box__suffix">%</span>
+              </div>
+              <div class="stat-box__label">személyre szabott figyelem</div>
+            </div>
+          </div>
+
+          <!-- Animated Calligraphic Signature SVG -->
+          <div class="about__signature reveal">
+            <svg class="signature-svg" viewBox="0 0 280 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Csapó Andrea aláírás">
+              <path class="signature-path" d="M26 42 C10 46, 12 16, 36 16 C48 16, 42 36, 34 40 C42 40, 48 30, 56 32 C62 34, 54 44, 62 42 C70 40, 74 30, 82 32 C88 33, 82 43, 90 41 C98 39, 102 28, 108 32 C114 36, 106 54, 102 58 C100 60, 106 38, 118 33 C128 29, 134 38, 126 42 C120 45, 118 36, 128 33 M126 22 L133 17 M152 44 L164 16 L172 43 M155 34 L170 33 M178 42 C182 32, 186 30, 190 40 C194 32, 200 30, 204 41 C210 38, 218 28, 224 14 C222 28, 218 42, 226 42 C234 42, 238 32, 244 33 C250 34, 248 42, 256 41 C264 40, 268 32, 274 35" stroke="#B84A32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="signature-caption">Csapó Andrea · Teniszoktató</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: INTERACTIVE COURT DIAGRAM (PÁLYATÉRKÉP)
+    ========================================================= -->
+    <section class="section section--forest court-section" id="modszer">
+      <div class="container">
+        <div class="court-section__header">
+          <div>
+            <div class="section-tag section-tag--light reveal">
+              <span class="section-tag__num">SET 02</span>
+              <span class="section-tag__line"></span>
+              <span class="section-tag__label">INTERAKTÍV PÁLYATÉRKÉP</span>
+            </div>
+            <h2 class="section-title section-title--light reveal">
+              A pálya minden pontján <em>magabiztosan.</em>
+            </h2>
+          </div>
+          <p class="court-section__intro reveal">
+            Kattints a pálya zónáira, és nézd meg, hogyan építjük fel együtt
+            a játékod legfontosabb elemeit az alapvonaltól a hálóig.
+          </p>
+        </div>
+
+        <div class="court-interactive reveal">
+          <!-- Interactive SVG Tennis Court -->
+          <div class="court-board">
+            <div class="court-board__label">KATTINTS EGY ZÓNÁRA</div>
+
+            <svg class="court-svg" id="courtSvg" viewBox="0 0 680 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interaktív teniszpálya zónatérkép">
+              <!-- Clay Court Surface -->
+              <rect x="24" y="24" width="632" height="372" rx="12" fill="#B64B33" />
+              <rect x="24" y="24" width="632" height="372" rx="12" fill="url(#clayGrad)" />
+
+              <!-- Inner Playing Court -->
+              <rect x="74" y="64" width="532" height="292" fill="#C4563D" />
+
+              <!-- Highlightable Tactical Zones -->
+              <rect class="court-zone is-active" id="zone-baseline" x="74" y="100" width="122" height="220" fill="#D4F238" fill-opacity="0.18" />
+              <rect class="court-zone" id="zone-serve" x="340" y="100" width="144" height="110" fill="#D4F238" fill-opacity="0" />
+              <rect class="court-zone" id="zone-net" x="284" y="100" width="112" height="220" fill="#D4F238" fill-opacity="0" />
+              <rect class="court-zone" id="zone-tactics" x="74" y="64" width="532" height="292" fill="#D4F238" fill-opacity="0" />
+
+              <!-- White Chalk Court Lines -->
+              <g class="court-lines-group" stroke="#F6F2EA" stroke-width="2.4" stroke-linecap="square">
+                <!-- Outer doubles boundary -->
+                <rect class="svg-court-line" x="74" y="64" width="532" height="292" />
+                <!-- Singles sidelines -->
+                <line class="svg-court-line" x1="74" y1="100" x2="606" y2="100" />
+                <line class="svg-court-line" x1="74" y1="320" x2="606" y2="320" />
+                <!-- Service lines -->
+                <line class="svg-court-line" x1="196" y1="100" x2="196" y2="320" />
+                <line class="svg-court-line" x1="484" y1="100" x2="484" y2="320" />
+                <!-- Center service line -->
+                <line class="svg-court-line" x1="196" y1="210" x2="484" y2="210" />
+                <!-- Center marks -->
+                <line class="svg-court-line" x1="74" y1="210" x2="88" y2="210" />
+                <line class="svg-court-line" x1="592" y1="210" x2="606" y2="210" />
+              </g>
+
+              <!-- Net Line & Posts -->
+              <line x1="340" y1="48" x2="340" y2="372" stroke="#0C1F19" stroke-width="4" stroke-dasharray="6 4" />
+              <line x1="340" y1="48" x2="340" y2="372" stroke="#F6F2EA" stroke-width="1.5" stroke-opacity="0.85" />
+              <circle cx="340" cy="48" r="5" fill="#F6F2EA" />
+              <circle cx="340" cy="372" r="5" fill="#F6F2EA" />
+
+              <!-- Animated Ball Trajectory Path -->
+              <path id="ballTrailPath" d="M 126 210 Q 269 112 412 155" stroke="#D4F238" stroke-width="2" stroke-dasharray="5 6" stroke-opacity="0.7" fill="none" />
+
+              <!-- Animated Moving Tennis Ball -->
+              <g id="courtBallGroup" transform="translate(126, 210)">
+                <circle class="court-ball-ripple" r="16" fill="none" stroke="#D4F238" stroke-width="1.8" />
+                <circle r="9" fill="#D4F238" stroke="#0C1F19" stroke-width="1.5" />
+                <path d="M-5 -6 C-1 -2, -1 2, -5 6 M5 -6 C1 -2, 1 2, 5 6" stroke="#0C1F19" stroke-width="1.2" fill="none" />
+              </g>
+
+              <!-- Interactive Hotspot Buttons (SVG ForeignObject / Groups) -->
+              <g class="hotspot is-active" data-zone="baseline" data-x="126" data-y="210" tabindex="0" role="button" aria-label="Alapvonal zóna">
+                <circle cx="126" cy="210" r="22" class="hotspot__pulse" />
+                <circle cx="126" cy="210" r="14" class="hotspot__core" />
+                <text x="126" y="214" text-anchor="middle" class="hotspot__num">01</text>
+              </g>
+
+              <g class="hotspot" data-zone="serve" data-x="412" data-y="155" tabindex="0" role="button" aria-label="Szervazóna">
+                <circle cx="412" cy="155" r="22" class="hotspot__pulse" />
+                <circle cx="412" cy="155" r="14" class="hotspot__core" />
+                <text x="412" y="159" text-anchor="middle" class="hotspot__num">02</text>
+              </g>
+
+              <g class="hotspot" data-zone="net" data-x="312" data-y="262" tabindex="0" role="button" aria-label="Háló előtti zóna">
+                <circle cx="312" cy="262" r="22" class="hotspot__pulse" />
+                <circle cx="312" cy="262" r="14" class="hotspot__core" />
+                <text x="312" y="266" text-anchor="middle" class="hotspot__num">03</text>
+              </g>
+
+              <g class="hotspot" data-zone="tactics" data-x="546" data-y="265" tabindex="0" role="button" aria-label="Teljes pálya taktika">
+                <circle cx="546" cy="265" r="22" class="hotspot__pulse" />
+                <circle cx="546" cy="265" r="14" class="hotspot__core" />
+                <text x="546" y="269" text-anchor="middle" class="hotspot__num">04</text>
+              </g>
+
+              <defs>
+                <linearGradient id="clayGrad" x1="24" y1="24" x2="656" y2="396" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#D4664B" stop-opacity="0.35" />
+                  <stop offset="1" stop-color="#7B2D1C" stop-opacity="0.35" />
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Zone Quick Selector Pills -->
+            <div class="court-pills" role="tablist" aria-label="Pályazónák">
+              <button class="court-pill is-active" data-zone="baseline" role="tab" aria-selected="true">01 · Alapvonal</button>
+              <button class="court-pill" data-zone="serve" role="tab" aria-selected="false">02 · Szerva</button>
+              <button class="court-pill" data-zone="net" role="tab" aria-selected="false">03 · Hálójáték</button>
+              <button class="court-pill" data-zone="tactics" role="tab" aria-selected="false">04 · Taktika</button>
+            </div>
+          </div>
+
+          <!-- Dynamic Zone Info Panel -->
+          <div class="court-panel" id="courtPanel" aria-live="polite">
+            <div class="court-panel__top">
+              <span class="court-panel__badge" id="zoneBadge">01 / ALAPVONAL</span>
+              <span class="court-panel__score" id="zoneScore">15 — 0</span>
+            </div>
+            <h3 class="court-panel__title" id="zoneTitle">Stabil tenyeres, fonák és ritmusérzék</h3>
+            <p class="court-panel__desc" id="zoneDesc">
+              Az alapvonalról indul minden jó labdamenet. Lépésről lépésre építjük fel a természetes ütőfogást, a tiszta találati pontot és a laza, sérülésmentes lendületet — így az ütéseid erőlködés nélkül lesznek pontosak.
+            </p>
+            <ul class="court-panel__list" id="zoneList">
+              <li>Helyes ütőfogás és testhelyzet</li>
+              <li>Dinamikus lábmunka és egyensúly</li>
+              <li>Biztos, hosszú labdamenetek felépítése</li>
+            </ul>
+            <div class="court-panel__meter">
+              <div class="court-panel__meter-head">
+                <span>Fókusz az edzéseken</span>
+                <strong id="zoneMetricLabel">Technika &amp; Ritmus</strong>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-bar__fill" id="zoneMeterFill" style="width: 92%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: EDZÉSTÍPUSOK (TRAINING PROGRAMS)
+    ========================================================= -->
+    <section class="section section--cream programs" id="edzesek">
+      <div class="container">
+        <div class="programs__header">
+          <div>
+            <div class="section-tag reveal">
+              <span class="section-tag__num">SET 03</span>
+              <span class="section-tag__line"></span>
+              <span class="section-tag__label">EDZÉSTÍPUSOK</span>
+            </div>
+            <h2 class="section-title reveal">
+              Válaszd a hozzád illő <em>játékformát.</em>
+            </h2>
+          </div>
+
+          <!-- Interactive Filter Tabs -->
+          <div class="filter-tabs reveal" role="tablist" aria-label="Edzéstípus szűrő">
+            <button class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">Összes</button>
+            <button class="filter-tab" data-filter="individual" role="tab" aria-selected="false">Egyéni</button>
+            <button class="filter-tab" data-filter="group" role="tab" aria-selected="false">Csoportos</button>
+            <button class="filter-tab" data-filter="starter" role="tab" aria-selected="false">Kezdő csomag</button>
+          </div>
+        </div>
+
+        <div class="programs__grid" id="programsGrid">
+          <!-- Card 1 -->
+          <article class="program-card tilt-card reveal" data-category="individual" data-cursor="RÉSZLETEK">
+            <div class="program-card__glare"></div>
+            <div class="program-card__head">
+              <span class="score-chip">15 — 0</span>
+              <span class="program-card__duration">60 PERC</span>
+            </div>
+            <h3 class="program-card__title">Egyéni teniszoktatás</h3>
+            <p class="program-card__desc">
+              A leggyorsabb fejlődési út: teljes figyelem, azonnali technikai visszajelzés és a saját tempódra szabott gyakorlatok.
+            </p>
+            <ul class="program-card__features">
+              <li>1-az-1-ben személyre szabott fókusz</li>
+              <li>Kezdőtől a haladó szintig</li>
+              <li>Rugalmas időpont-egyeztetés</li>
+            </ul>
+            <div class="program-card__footer">
+              <div class="program-card__price">
+                <span>Teszt ár / alkalom</span>
+                <strong>Egyéni megállapodás</strong>
+              </div>
+              <a href="#kapcsolat" class="card-cta" data-select-program="Egyéni oktatás">
+                <span>Érdeklődöm</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="program-card tilt-card reveal" style="--reveal-delay: 0.1s" data-category="group" data-cursor="RÉSZLETEK">
+            <div class="program-card__glare"></div>
+            <div class="program-card__head">
+              <span class="score-chip">30 — 0</span>
+              <span class="program-card__duration">60 / 90 PERC</span>
+            </div>
+            <h3 class="program-card__title">Páros &amp; Kiscsoportos</h3>
+            <p class="program-card__desc">
+              2–4 fős, lendületes edzések barátoknak, pároknak vagy hasonló tudásszintű játékosoknak — sok éles labdamenettel.
+            </p>
+            <ul class="program-card__features">
+              <li>Pörgős, motiváló közösségi hangulat</li>
+              <li>Páros taktika és játékszituációk</li>
+              <li>Kedvezőbb költség megosztva</li>
+            </ul>
+            <div class="program-card__footer">
+              <div class="program-card__price">
+                <span>Létszám</span>
+                <strong>2 – 4 fő / pálya</strong>
+              </div>
+              <a href="#kapcsolat" class="card-cta" data-select-program="Páros / Kiscsoportos">
+                <span>Érdeklődöm</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="program-card tilt-card reveal" style="--reveal-delay: 0.18s" data-category="group" data-cursor="RÉSZLETEK">
+            <div class="program-card__glare"></div>
+            <div class="program-card__head">
+              <span class="score-chip">40 — 0</span>
+              <span class="program-card__duration">60 PERC</span>
+            </div>
+            <h3 class="program-card__title">Gyermek &amp; Junior</h3>
+            <p class="program-card__desc">
+              Játékos alapozás gyermekeknek és fiataloknak: mozgáskoordináció, labdaérzék, kitartás és örömteli sikerélmények.
+            </p>
+            <ul class="program-card__features">
+              <li>Korosztályhoz igazított labdák és pálya</li>
+              <li>Türelmes, támogató pedagógiai szemlélet</li>
+              <li>Egyéni vagy 2–4 fős kiscsoportban</li>
+            </ul>
+            <div class="program-card__footer">
+              <div class="program-card__price">
+                <span>Ajánlott korosztály</span>
+                <strong>6 – 16 éves korig</strong>
+              </div>
+              <a href="#kapcsolat" class="card-cta" data-select-program="Gyermek & Junior">
+                <span>Érdeklődöm</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4: Featured Dark / Terracotta Card -->
+          <article class="program-card program-card--featured tilt-card reveal" style="--reveal-delay: 0.26s" data-category="starter individual" data-cursor="NÉPSZERŰ">
+            <div class="program-card__glare"></div>
+            <div class="program-card__head">
+              <span class="score-chip score-chip--lime">GAME · KEZDŐ</span>
+              <span class="program-card__duration">4 ALKALOM</span>
+            </div>
+            <h3 class="program-card__title">„Első Szerva” induló csomag</h3>
+            <p class="program-card__desc">
+              Még sosem fogtál ütőt? 4 egymásra épülő egyéni alkalom alatt megtanulod az alapütéseket és az első önálló labdameneteket.
+            </p>
+            <ul class="program-card__features">
+              <li>Ütőt és labdát végig biztosítok</li>
+              <li>Nulláról a biztos labdamenetekig</li>
+              <li>Ideális kipróbáláshoz, kötöttségek nélkül</li>
+            </ul>
+            <div class="program-card__footer">
+              <div class="program-card__price">
+                <span>Ajánlott</span>
+                <strong>Teljesen kezdőknek</strong>
+              </div>
+              <a href="#kapcsolat" class="card-cta card-cta--lime" data-select-program="Első Szerva csomag">
+                <span>Kipróbálom</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: VISUAL INTERLUDE & HOW IT WORKS (FOLYAMAT)
+    ========================================================= -->
+    <section class="section section--linen experience" id="elmeny">
+      <div class="container">
+        <div class="experience__top">
+          <div class="experience__images">
+            <figure class="exp-photo exp-photo--main reveal" data-cursor="MOZGALOM">
+              <img
+                src="https://images.unsplash.com/photo-1740020923319-e445c4a69601?auto=format&fit=crop&w=1200&q=85"
+                onerror="this.onerror=null;this.src='assets/training-action.svg';"
+                alt="Napsütötte salakos teniszpálya bírói székkel és frissen húzott vonalakkal"
+                class="parallax-img"
+                data-speed="0.07"
+              />
+              <figcaption>
+                <span>01 / DINAMIKA</span>
+                <small>Tiszta találat, felszabadult lendület</small>
+              </figcaption>
+            </figure>
+
+            <figure class="exp-photo exp-photo--sub reveal" style="--reveal-delay: 0.16s" data-cursor="RÉSZLETEK">
+              <img
+                src="https://images.unsplash.com/photo-1519672808815-bdd52bb3bd41?auto=format&fit=crop&w=1200&q=85"
+                onerror="this.onerror=null;this.src='assets/court-detail.svg';"
+                alt="Teniszlabdák és teniszütő a pályán edzésre készen"
+                class="parallax-img"
+                data-speed="-0.06"
+              />
+              <figcaption>
+                <span>02 / MINŐSÉG</span>
+                <small>Felszerelés minden edzésre készen</small>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="experience__steps">
+            <div class="section-tag reveal">
+              <span class="section-tag__num">SET 04</span>
+              <span class="section-tag__line"></span>
+              <span class="section-tag__label">HOGYAN ZAJLIK?</span>
+            </div>
+
+            <h2 class="section-title reveal">
+              Az első lépéstől a <em>felszabadult</em> játékig.
+            </h2>
+
+            <ol class="step-list">
+              <li class="step-item reveal">
+                <span class="step-item__index">01</span>
+                <div class="step-item__body">
+                  <h3>Rövid egyeztetés és próbaedzés</h3>
+                  <p>Megbeszéljük a tapasztalatodat és a céljaidat, majd egy laza, jó hangulatú első alkalmon felmérjük, honnan érdemes elindulni.</p>
+                </div>
+              </li>
+              <li class="step-item reveal" style="--reveal-delay: 0.12s">
+                <span class="step-item__index">02</span>
+                <div class="step-item__body">
+                  <h3>Érthető, tiszta technikai építkezés</h3>
+                  <p>Felesleges szakszavak helyett egyszerű, jól érezhető mozdulatokra koncentrálunk, hogy gyorsan jöjjön az első „ráéreztem!” pillanat.</p>
+                </div>
+              </li>
+              <li class="step-item reveal" style="--reveal-delay: 0.22s">
+                <span class="step-item__index">03</span>
+                <div class="step-item__body">
+                  <h3>Valódi labdamenetek minden órán</h3>
+                  <p>Nem csak kosárból ütünk: minden edzésbe beépítünk játékos feladatokat és pontszerző labdameneteket, hogy a tanultak élesben is működjenek.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: VÉLEMÉNYEK (SCOREBOARD CAROUSEL)
+    ========================================================= -->
+    <section class="section section--clay testimonials" id="velemenyek">
+      <div class="container">
+        <div class="testimonials__wrap">
+          <div class="testimonials__head">
+            <div class="section-tag section-tag--light reveal">
+              <span class="section-tag__num">SET 05</span>
+              <span class="section-tag__line"></span>
+              <span class="section-tag__label">VISSZAJELZÉSEK</span>
+            </div>
+            <div class="testimonials__controls reveal">
+              <span class="testimonials__counter" id="reviewCounter">01 / 03</span>
+              <button class="circle-btn" id="prevReview" aria-label="Előző vélemény" data-cursor="ELŐZŐ">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M5 12L11 6M5 12L11 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="circle-btn" id="nextReview" aria-label="Következő vélemény" data-cursor="KÖVETKEZŐ">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="testimonial-stage reveal" id="testimonialStage">
+            <blockquote class="testimonial-slide is-active">
+              <p class="testimonial-slide__quote">
+                „Harminc fölött, teljesen kezdőként vágtam bele, és őszintén izgultam az első óra előtt. Andrea nyugodtsága és érthető magyarázatai miatt már az első edzés végén valódi labdameneteket játszottunk — azóta ez a hét legjobb egy órája.”
+              </p>
+              <footer class="testimonial-slide__author">
+                <strong>Kovács Eszter</strong>
+                <span>Felnőtt kezdő tanítvány · Egyéni oktatás (minta vélemény)</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-slide">
+              <p class="testimonial-slide__quote">
+                „Évekig játszottam hobbi szinten, de a szervám és a fonákom mindig bizonytalan maradt. Néhány alkalom alatt két apró technikai változtatással teljesen új szintre emelte a játékomat, ráadásul elképesztően jó hangulatban telnek az edzések.”
+              </p>
+              <footer class="testimonial-slide__author">
+                <strong>Szabó Márton</strong>
+                <span>Újrakezdő hobbijátékos · Technikai fejlesztés (minta vélemény)</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-slide">
+              <p class="testimonial-slide__quote">
+                „A 9 éves kisfiamat hozzuk Andreához kiscsoportos edzésre. Imádja, mert minden feladat játékos, mégis rengeteget fejlődött a mozgása és a koncentrációja. Szülőként külön jó látni, mennyi türelemmel és lelkesedéssel tanít.”
+              </p>
+              <footer class="testimonial-slide__author">
+                <strong>Tóth-Nagy Réka</strong>
+                <span>Junior tanítvány édesanyja · Kiscsoportos oktatás (minta vélemény)</span>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="testimonial-progress" aria-hidden="true">
+            <div class="testimonial-progress__bar" id="reviewProgress"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: KAPCSOLAT & PRÓBAEDZÉS FOGLALÁS
+    ========================================================= -->
+    <section class="section section--forest contact" id="kapcsolat">
+      <div class="container contact__grid">
+        <!-- Left Info -->
+        <div class="contact__info">
+          <div class="section-tag section-tag--light reveal">
+            <span class="section-tag__num">MATCH POINT</span>
+            <span class="section-tag__line"></span>
+            <span class="section-tag__label">KAPCSOLAT</span>
+          </div>
+
+          <h2 class="section-title section-title--light reveal">
+            Lépjünk pályára <em>együtt.</em>
+          </h2>
+
+          <p class="contact__lead reveal">
+            Írj pár sort arról, milyen szinten játszol és mely napszakok a legjobbak
+            számodra — hamarosan visszajelzek a szabad pályaidőpontokkal!
+          </p>
+
+          <div class="contact-cards reveal">
+            <div class="contact-card">
+              <span class="contact-card__label">OKTATÓ</span>
+              <strong class="contact-card__val">Csapó Andrea</strong>
+            </div>
+            <div class="contact-card">
+              <span class="contact-card__label">E-MAIL (MINTA)</span>
+              <a href="mailto:hello@csapoandrea-tenisz.hu" class="contact-card__val contact-card__link">hello@csapoandrea-tenisz.hu</a>
+            </div>
+            <div class="contact-card">
+              <span class="contact-card__label">TELEFON (MINTA)</span>
+              <a href="tel:+36301234567" class="contact-card__val contact-card__link">+36 30 123 4567</a>
+            </div>
+            <div class="contact-card">
+              <span class="contact-card__label">IDŐSÁVOK</span>
+              <strong class="contact-card__val">Hétköznap reggel / délután · Hétvégén</strong>
+            </div>
+          </div>
+
+          <div class="contact__note reveal">
+            <span class="pulse-dot"></span>
+            <span>Első alkalommal ütőt és labdát is díjmentesen biztosítok — elég egy sportcipő és jókedv.</span>
+          </div>
+        </div>
+
+        <!-- Right Interactive Booking Form -->
+        <div class="booking-card reveal" style="--reveal-delay: 0.14s">
+          <canvas class="booking-card__confetti" id="confettiCanvas" aria-hidden="true"></canvas>
+
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="booking-form__head">
+              <h3>Próbaedzés &amp; érdeklődés</h3>
+              <span class="score-chip score-chip--lime">TESZT ŰRLAP</span>
+            </div>
+
+            <!-- Interactive Level Picker -->
+            <div class="form-group">
+              <label class="form-label">Jelenlegi szinted</label>
+              <div class="choice-pills" data-choice-group="level">
+                <button type="button" class="choice-pill is-selected" data-value="Teljesen kezdő">Teljesen kezdő</button>
+                <button type="button" class="choice-pill" data-value="Újrakezdő">Újrakezdő</button>
+                <button type="button" class="choice-pill" data-value="Haladó">Haladó</button>
+              </div>
+              <input type="hidden" name="level" id="inputLevel" value="Teljesen kezdő" />
+            </div>
+
+            <!-- Interactive Program Picker -->
+            <div class="form-group">
+              <label class="form-label">Milyen edzés érdekel?</label>
+              <div class="choice-pills" data-choice-group="program">
+                <button type="button" class="choice-pill is-selected" data-value="Egyéni oktatás">Egyéni oktatás</button>
+                <button type="button" class="choice-pill" data-value="Páros / Kiscsoportos">Páros / Csoportos</button>
+                <button type="button" class="choice-pill" data-value="Gyermek & Junior">Gyermek &amp; Junior</button>
+                <button type="button" class="choice-pill" data-value="Első Szerva csomag">Első Szerva csomag</button>
+              </div>
+              <input type="hidden" name="program" id="inputProgram" value="Egyéni oktatás" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="inputName">Neved *</label>
+                <input class="form-input" type="text" id="inputName" name="name" placeholder="Pl. Kiss Anna" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="inputContact">E-mail vagy telefon *</label>
+                <input class="form-input" type="text" id="inputContact" name="contact" placeholder="Pl. anna@email.hu" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="inputMessage">Üzenet / preferált napszak</label>
+              <textarea class="form-input form-textarea" id="inputMessage" name="message" rows="3" placeholder="Pl. Hétköznap 17:00 után vagy szombat délelőtt lenne ideális..."></textarea>
+            </div>
+
+            <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn--primary btn--full magnetic" data-cursor="KÜLDÉS">
+              <span class="btn__text">Üzenet küldése</span>
+              <span class="btn__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </form>
+
+          <!-- Success Celebration State -->
+          <div class="booking-success" id="bookingSuccess" hidden>
+            <div class="booking-success__ball" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" fill="#D4F238"/><path d="M12 14 C26 24, 26 40, 12 50 M52 14 C38 24, 38 40, 52 50" stroke="#0C1F19" stroke-width="3.5" stroke-linecap="round"/></svg>
+            </div>
+            <span class="score-chip score-chip--lime">GAME · SET · MATCH</span>
+            <h3>Köszönöm az érdeklődést!</h3>
+            <p id="successSummary"></p>
+            <p class="booking-success__demo-note">
+              Ez egy teszt bemutatkozó oldal, így valódi üzenetküldés még nincs bekötve — élesítéskor közvetlenül Andrea e-mail címére érkezik majd a megkeresés.
+            </p>
+            <button type="button" class="btn btn--ghost" id="resetBookingBtn">Új üzenet írása</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__col">
+          <span class="footer__eyebrow">TENISZOKTATÁS · STÍLUS &amp; PRECIZITÁS</span>
+          <p class="footer__tagline">Minden jó mérkőzés egy bátor első szervával kezdődik.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Lábléc navigáció">
+          <a href="#rolam">Rólam</a>
+          <a href="#modszer">Pályatérkép</a>
+          <a href="#edzesek">Edzések</a>
+          <a href="#velemenyek">Vélemények</a>
+          <a href="#kapcsolat">Kapcsolat</a>
+        </nav>
+
+        <a href="#top" class="back-top magnetic" data-cursor="FEL">
+          <span>Vissza az alapvonalra</span>
+          <span class="back-top__icon" aria-hidden="true">↑</span>
+        </a>
+      </div>
+
+      <div class="footer__wordmark" aria-hidden="true">CSAPÓ ANDREA</div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Csapó Andrea · Teniszoktató — Teszt bemutatkozó koncepció</span>
+        <div class="footer__socials">
+          <a href="#kapcsolat">Instagram</a>
+          <a href="#kapcsolat">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="900" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132D25"/>
+      <stop offset="52%" stop-color="#0C1F19"/>
+      <stop offset="100%" stop-color="#221814"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#CE5F45" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0C1F19" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#pbg)"/>
+  <rect width="900" height="1200" fill="url(#glow)"/>
+  <!-- Editorial court poster geometry -->
+  <rect x="64" y="64" width="772" height="1072" rx="18" stroke="#F6F2EA" stroke-opacity="0.18" stroke-width="2"/>
+  <line x1="64" y1="600" x2="836" y2="600" stroke="#F6F2EA" stroke-opacity="0.14" stroke-width="2"/>
+  <line x1="450" y1="64" x2="450" y2="1136" stroke="#F6F2EA" stroke-opacity="0.14" stroke-width="2"/>
+  <!-- Stylized minimalist tennis racket silhouette -->
+  <g transform="translate(450 510) rotate(-26)">
+    <ellipse cx="0" cy="-95" rx="132" ry="176" stroke="#F6F2EA" stroke-width="14" fill="rgba(246,242,234,0.03)"/>
+    <!-- Racket strings -->
+    <g stroke="#F6F2EA" stroke-opacity="0.22" stroke-width="2">
+      <line x1="-80" y1="-235" x2="-80" y2="45"/>
+      <line x1="-40" y1="-260" x2="-40" y2="70"/>
+      <line x1="0" y1="-268" x2="0" y2="78"/>
+      <line x1="40" y1="-260" x2="40" y2="70"/>
+      <line x1="80" y1="-235" x2="80" y2="45"/>
+      <line x1="-115" y1="-175" x2="115" y2="-175"/>
+      <line x1="-128" y1="-120" x2="128" y2="-120"/>
+      <line x1="-128" y1="-65" x2="128" y2="-65"/>
+      <line x1="-112" y1="-10" x2="112" y2="-10"/>
+    </g>
+    <path d="M-38 72 L-14 176 L14 176 L38 72" stroke="#F6F2EA" stroke-width="12" stroke-linejoin="round"/>
+    <rect x="-15" y="174" width="30" height="175" rx="8" fill="#B84A32" stroke="#F6F2EA" stroke-width="4"/>
+  </g>
+  <!-- Optic-yellow tennis ball -->
+  <g transform="translate(610 340)">
+    <circle r="54" fill="#D4F238"/>
+    <path d="M-34 -38 C-8 -16, -8 16, -34 38 M34 -38 C8 -16, 8 16, 34 38" stroke="#0C1F19" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Editorial Monogram -->
+  <text x="450" y="965" text-anchor="middle" fill="#F6F2EA" font-family="Georgia, serif" font-size="68" letter-spacing="10" opacity="0.9">CS · A</text>
+  <text x="450" y="1015" text-anchor="middle" fill="#D4F238" font-family="monospace" font-size="18" letter-spacing="8">TENISZOKTATÓ · PORTRÉ HELYE</text>
+</svg>
