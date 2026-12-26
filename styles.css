@@ -744,10 +744,10 @@ button {
   font-family: var(--font-serif);
   font-size: clamp(3.3rem, 7.6vw, 6.7rem);
   font-weight: 500;
-  line-height: 0.97;
+  line-height: 1.06;
   letter-spacing: -0.02em;
   color: var(--white);
-  margin-bottom: 26px;
+  margin-bottom: 22px;
 }
 
 .hero__title em {
@@ -759,7 +759,14 @@ button {
 .line-mask {
   display: block;
   overflow: hidden;
-  padding-bottom: 0.08em;
+  padding-top: 0.05em;
+  padding-bottom: 0.28em;
+  padding-right: 0.08em;
+  margin-bottom: -0.22em;
+}
+
+.line-mask:last-child {
+  margin-bottom: 0;
 }
 
 .line-inner {
@@ -772,6 +779,10 @@ button {
   transform: translateY(38px);
   transition: opacity 0.95s var(--ease-expo), transform 1.05s var(--ease-expo);
   transition-delay: var(--delay, 0s);
+}
+
+.line-inner.hero-animate {
+  transform: translateY(108%);
 }
 
 body.is-ready .hero-animate {
