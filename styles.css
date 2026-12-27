@@ -1091,16 +1091,18 @@ body.is-ready .hero-animate {
 .portrait-frame__mask {
   overflow: hidden;
   border-radius: var(--radius-md);
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 5;
   background: var(--forest-800);
   box-shadow: 0 28px 65px rgba(12, 31, 25, 0.16);
 }
 
 .portrait-frame__img {
+  position: relative;
+  top: -4%;
   width: 100%;
   height: 108%;
   object-fit: cover;
-  object-position: center top;
+  object-position: 65% 12%;
   will-change: transform;
 }
 
@@ -1142,8 +1144,8 @@ body.is-ready .hero-animate {
 .about__floating-card {
   position: relative;
   margin: -34px 0 0 auto;
-  max-width: 310px;
-  padding: 22px 24px;
+  max-width: 390px;
+  padding: 22px 26px;
   border-radius: var(--radius-md);
   background: var(--white);
   box-shadow: 0 20px 44px rgba(12, 31, 25, 0.1);
@@ -1169,8 +1171,36 @@ body.is-ready .hero-animate {
 
 .about__text {
   color: var(--ink-700);
-  margin-bottom: 36px;
+  margin-bottom: 24px;
   line-height: 1.78;
+}
+
+.about__values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.value-pill {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(184, 74, 50, 0.09);
+  color: var(--clay-600);
+  border: 1px solid rgba(184, 74, 50, 0.22);
+  transition: transform 0.25s var(--ease-expo), background-color 0.25s ease, color 0.25s ease;
+}
+
+.value-pill:hover {
+  transform: translateY(-2px);
+  background: var(--forest-900);
+  color: var(--lime);
+  border-color: var(--forest-900);
 }
 
 .stats-grid {
@@ -1526,6 +1556,14 @@ body.is-ready .hero-animate {
   margin-bottom: 48px;
 }
 
+.programs__intro {
+  max-width: 680px;
+  color: var(--ink-700);
+  font-size: 1rem;
+  line-height: 1.74;
+  margin-top: -8px;
+}
+
 .filter-tabs {
   display: inline-flex;
   flex-wrap: wrap;
@@ -1813,6 +1851,8 @@ body.is-ready .hero-animate {
 }
 
 .exp-photo img {
+  position: relative;
+  top: -6%;
   width: 100%;
   height: 112%;
   object-fit: cover;
@@ -1853,6 +1893,17 @@ body.is-ready .hero-animate {
   flex-direction: column;
   gap: 28px;
   margin-top: 12px;
+}
+
+.experience__lead {
+  font-size: 1.08rem;
+  font-weight: 500;
+  color: var(--forest-900);
+  line-height: 1.66;
+  margin-top: -10px;
+  margin-bottom: 28px;
+  padding-left: 16px;
+  border-left: 3px solid var(--clay-500);
 }
 
 .step-item {
@@ -2028,6 +2079,11 @@ body.is-ready .hero-animate {
   font-size: 1.02rem;
   line-height: 1.75;
   margin-bottom: 34px;
+}
+
+.contact__lead strong {
+  color: var(--white);
+  font-weight: 600;
 }
 
 .contact-cards {
