@@ -626,6 +626,87 @@
   }
 
   /* ------------------------------------------------------------------------
+     7B. INTERACTIVE BALL-MACHINE PRECISION VISUALIZER (ADOGATÓGÉP)
+  ------------------------------------------------------------------------ */
+  const machineViz = document.getElementById('machineViz');
+  const machineBall = document.getElementById('machineBall');
+  const machineRipple = document.getElementById('machineRipple');
+  const machineRepCount = document.getElementById('machineRepCount');
+  const machineSpeedLabel = document.getElementById('machineSpeedLabel');
+  const machineSpeedBtns = document.querySelectorAll('[data-machine-speed]');
+
+  if (machineViz && machineBall) {
+    const speedPresets = {
+      slow: { duration: 1950, pause: 550, label: 'LASSABB TEMPÓ · TECHNIKA' },
+      medium: { duration: 1250, pause: 340, label: 'KÖZEPES TEMPÓ · RITMUS' },
+      fast: { duration: 760, pause: 210, label: 'GYORS TEMPÓ · REAKCIÓ' }
+    };
+
+    let currentSpeed = 'medium';
+    let rep = 1;
+    let cycleStart = performance.now();
+    let landedThisCycle = false;
+
+    machineSpeedBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const speedKey = btn.dataset.machineSpeed;
+        if (!speedPresets[speedKey]) return;
+        currentSpeed = speedKey;
+        cycleStart = performance.now();
+        landedThisCycle = false;
+        machineSpeedBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        if (machineSpeedLabel) {
+          machineSpeedLabel.textContent = speedPresets[speedKey].label;
+        }
+      });
+    });
+
+    if (!prefersReducedMotion) {
+      function tickMachine(now) {
+        const rect = machineViz.getBoundingClientRect();
+        const inView = rect.bottom > -100 && rect.top < window.innerHeight + 100;
+
+        if (!document.hidden && inView) {
+          const cfg = speedPresets[currentSpeed];
+          const total = cfg.duration + cfg.pause;
+          const elapsed = now - cycleStart;
+
+          if (elapsed >= total) {
+            cycleStart = now;
+            landedThisCycle = false;
+          } else if (elapsed <= cfg.duration) {
+            const t = elapsed / cfg.duration;
+            const inv = 1 - t;
+            const x = inv * inv * 64 + 2 * inv * t * 196 + t * t * 322;
+            const y = inv * inv * 122 + 2 * inv * t * 28 + t * t * 142;
+            machineBall.setAttribute('transform', `translate(${x.toFixed(1)}, ${y.toFixed(1)})`);
+            machineBall.setAttribute('opacity', '1');
+            if (machineRipple) machineRipple.setAttribute('opacity', '0');
+          } else {
+            if (!landedThisCycle) {
+              landedThisCycle = true;
+              rep = rep >= 100 ? 1 : rep + 1;
+              if (machineRepCount) {
+                machineRepCount.textContent = String(rep).padStart(3, '0');
+              }
+            }
+            const pt = (elapsed - cfg.duration) / cfg.pause;
+            machineBall.setAttribute('opacity', String(Math.max(0, 1 - pt * 1.4).toFixed(2)));
+            if (machineRipple) {
+              machineRipple.setAttribute('rx', String((8 + pt * 26).toFixed(1)));
+              machineRipple.setAttribute('ry', String((2.5 + pt * 7.5).toFixed(1)));
+              machineRipple.setAttribute('opacity', String(Math.max(0, 0.9 - pt).toFixed(2)));
+            }
+          }
+        }
+
+        requestAnimationFrame(tickMachine);
+      }
+      requestAnimationFrame(tickMachine);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
      8. TESTIMONIALS CAROUSEL
   ------------------------------------------------------------------------ */
   const slides = document.querySelectorAll('.testimonial-slide');

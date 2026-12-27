@@ -230,6 +230,7 @@
       <div class="ribbon__track">
         <div class="ribbon__group">
           <span>SZENVEDÉLY</span><i class="ribbon__ball"></i>
+          <span>ADOGATÓGÉP</span><i class="ribbon__ball"></i>
           <span>KITARTÁS</span><i class="ribbon__ball"></i>
           <span>FEGYELEM</span><i class="ribbon__ball"></i>
           <span>KONCENTRÁCIÓ</span><i class="ribbon__ball"></i>
@@ -241,6 +242,7 @@
         </div>
         <div class="ribbon__group">
           <span>SZENVEDÉLY</span><i class="ribbon__ball"></i>
+          <span>ADOGATÓGÉP</span><i class="ribbon__ball"></i>
           <span>KITARTÁS</span><i class="ribbon__ball"></i>
           <span>FEGYELEM</span><i class="ribbon__ball"></i>
           <span>KONCENTRÁCIÓ</span><i class="ribbon__ball"></i>
@@ -522,6 +524,7 @@
           <!-- Interactive Filter Tabs -->
           <div class="filter-tabs reveal" role="tablist" aria-label="Edzéstípus szűrő">
             <button class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">Összes</button>
+            <button class="filter-tab" data-filter="machine" role="tab" aria-selected="false">Újdonság · Adogatógép</button>
             <button class="filter-tab" data-filter="individual" role="tab" aria-selected="false">Egyéni</button>
             <button class="filter-tab" data-filter="group" role="tab" aria-selected="false">Csoportos</button>
             <button class="filter-tab" data-filter="starter" role="tab" aria-selected="false">Kezdő csomag</button>
@@ -529,6 +532,103 @@
         </div>
 
         <div class="programs__grid" id="programsGrid">
+          <!-- Spotlight Card: ÚJDONSÁG! Adogatógépes teniszoktatás -->
+          <article class="program-card program-card--spotlight reveal" data-category="machine individual">
+            <div class="spotlight__body">
+              <div class="program-card__head">
+                <span class="score-chip score-chip--lime score-chip--live">
+                  <span class="pulse-dot pulse-dot--dark" aria-hidden="true"></span>
+                  <span>ÚJDONSÁG!</span>
+                </span>
+                <span class="program-card__duration">CSAPÓ ANDREA · TENISZEDZŐ</span>
+              </div>
+
+              <h3 class="program-card__title spotlight__title">Adogatógépes teniszoktatás</h3>
+
+              <p class="program-card__desc spotlight__desc">
+                Az adogatógép segítségével ugyanazt a labdát akár <strong>100 alkalommal</strong> is megütheted — mindig pontosan ugyanarra a helyre kapod. A sebességet is beállíthatjuk, így lassabb és gyorsabb tempóban is gyakorolhatsz.
+              </p>
+
+              <p class="program-card__desc spotlight__desc">
+                Ez lehetőséget ad arra, hogy alaposan megfigyeljük és javítsuk az ütőmozdulataidat. <strong>Én végig melletted leszek, figyelem a technikádat és segítek a fejlődésben!</strong>
+              </p>
+
+              <div class="spotlight-specs">
+                <div class="spotlight-spec">
+                  <strong>Akár 100×</strong>
+                  <span>ugyanarra a pontra érkező labda</span>
+                </div>
+                <div class="spotlight-spec">
+                  <strong>Állítható tempó</strong>
+                  <span>lassabb &amp; gyorsabb sebesség</span>
+                </div>
+                <div class="spotlight-spec">
+                  <strong>Edzői figyelem</strong>
+                  <span>folyamatos technikai javítás</span>
+                </div>
+              </div>
+
+              <div class="program-card__footer spotlight__footer">
+                <div class="program-card__price">
+                  <span>Technikai fejlesztés</span>
+                  <strong>Precíz ismétlés · Végig edzővel</strong>
+                </div>
+                <a href="#kapcsolat" class="card-cta card-cta--lime" data-select-program="Adogatógépes oktatás" data-cursor="KIPRÓBÁLOM">
+                  <span>Kipróbálom az adogatógépet</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Ball-Machine Trajectory Visualizer -->
+            <div class="machine-viz" id="machineViz">
+              <div class="machine-viz__top">
+                <span class="machine-viz__status" id="machineSpeedLabel">KÖZEPES TEMPÓ · RITMUS</span>
+                <span class="machine-viz__rep">ISMÉTLÉS <strong id="machineRepCount">001</strong> / 100</span>
+              </div>
+
+              <svg class="machine-viz__svg" viewBox="0 0 380 185" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adogatógép labdaröppálya animáció">
+                <!-- Court baseline surface -->
+                <rect x="14" y="138" width="352" height="32" rx="8" fill="#B84A32" fill-opacity="0.34" />
+                <line x1="22" y1="146" x2="358" y2="146" stroke="#F6F2EA" stroke-width="2" stroke-opacity="0.7" />
+
+                <!-- Tennis Net -->
+                <line x1="196" y1="96" x2="196" y2="146" stroke="#F6F2EA" stroke-width="2.2" />
+                <line x1="196" y1="96" x2="196" y2="146" stroke="#081612" stroke-width="5" stroke-dasharray="4 4" stroke-opacity="0.45" />
+                <circle cx="196" cy="94" r="3.5" fill="#D4F238" />
+
+                <!-- Ball Machine Silhouette -->
+                <g transform="translate(26, 102)">
+                  <rect x="0" y="12" width="36" height="30" rx="6" fill="#1B3D32" stroke="#F6F2EA" stroke-opacity="0.55" stroke-width="1.5" />
+                  <path d="M6 12 L12 0 L28 0 L34 12" fill="#0C1F19" stroke="#D4F238" stroke-width="1.4" />
+                  <circle cx="33" cy="22" r="5" fill="#081612" stroke="#D4F238" stroke-width="1.5" />
+                  <circle cx="8" cy="43" r="4" fill="#F6F2EA" fill-opacity="0.7" />
+                  <circle cx="28" cy="43" r="4" fill="#F6F2EA" fill-opacity="0.7" />
+                </g>
+
+                <!-- Precision Target Zone -->
+                <ellipse cx="322" cy="146" rx="22" ry="6" fill="#D4F238" fill-opacity="0.18" stroke="#D4F238" stroke-width="1.4" />
+                <ellipse id="machineRipple" cx="322" cy="146" rx="8" ry="2.5" fill="none" stroke="#D4F238" stroke-width="1.6" opacity="0" />
+                <circle cx="322" cy="146" r="3" fill="#D4F238" />
+
+                <!-- Precision Arc Guide -->
+                <path id="machineArcPath" d="M 64 122 Q 196 28 322 142" stroke="#D4F238" stroke-width="1.6" stroke-dasharray="5 6" stroke-opacity="0.5" fill="none" />
+
+                <!-- Animated Flying Tennis Ball -->
+                <g id="machineBall" transform="translate(64, 122)">
+                  <circle r="7.5" fill="#D4F238" stroke="#081612" stroke-width="1.3" />
+                  <path d="M-4 -4.5 C-1 -1.5, -1 1.5, -4 4.5 M4 -4.5 C1 -1.5, 1 1.5, 4 4.5" stroke="#081612" stroke-width="1" fill="none" />
+                </g>
+              </svg>
+
+              <div class="machine-controls" role="group" aria-label="Adogatógép tempó kipróbálása">
+                <span class="machine-controls__label">TEMPÓ:</span>
+                <button type="button" class="machine-speed-btn" data-machine-speed="slow">Lassabb</button>
+                <button type="button" class="machine-speed-btn is-active" data-machine-speed="medium">Közepes</button>
+                <button type="button" class="machine-speed-btn" data-machine-speed="fast">Gyors</button>
+              </div>
+            </div>
+          </article>
           <!-- Card 1 -->
           <article class="program-card tilt-card reveal" data-category="individual" data-cursor="RÉSZLETEK">
             <div class="program-card__glare"></div>
@@ -613,28 +713,29 @@
             </div>
           </article>
 
-          <!-- Card 4: Featured Dark / Terracotta Card -->
-          <article class="program-card program-card--featured tilt-card reveal" style="--reveal-delay: 0.26s" data-category="starter individual" data-cursor="NÉPSZERŰ">
+          <!-- Card 4: Featured Dark Card — Első ütések csomag -->
+          <article class="program-card program-card--featured tilt-card reveal" style="--reveal-delay: 0.26s" data-category="starter individual" data-cursor="49.990 FT">
             <div class="program-card__glare"></div>
             <div class="program-card__head">
-              <span class="score-chip score-chip--lime">GAME · KEZDŐ</span>
+              <span class="score-chip score-chip--lime">GAME · TÉLI SZEZON</span>
               <span class="program-card__duration">4 ALKALOM</span>
             </div>
-            <h3 class="program-card__title">„Első Szerva” induló csomag</h3>
+            <h3 class="program-card__title">„Első ütések” csomag</h3>
             <p class="program-card__desc">
               Még sosem fogtál ütőt? 4 egymásra épülő egyéni alkalom alatt megtanulod az alapütéseket és az első önálló labdameneteket.
             </p>
             <ul class="program-card__features">
-              <li>Ütőt és labdát végig biztosítok</li>
+              <li>4 alkalom · pályadíj, ütő és labda az árban</li>
               <li>Nulláról a biztos labdamenetekig</li>
               <li>Ideális kipróbáláshoz, kötöttségek nélkül</li>
             </ul>
-            <div class="program-card__footer">
+            <div class="program-card__footer program-card__footer--priced">
               <div class="program-card__price">
-                <span>Ajánlott</span>
-                <strong>Teljesen kezdőknek</strong>
+                <span>Csomagár (4 alkalom)</span>
+                <strong class="program-card__amount">49.990 Ft</strong>
+                <small class="program-card__validity">Pályadíj, ütő és labda benne van · Érvényes a téli szezonban, 2027.04.01-ig</small>
               </div>
-              <a href="#kapcsolat" class="card-cta card-cta--lime" data-select-program="Első Szerva csomag">
+              <a href="#kapcsolat" class="card-cta card-cta--lime" data-select-program="Első ütések csomag">
                 <span>Kipróbálom</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
@@ -859,9 +960,10 @@
               <label class="form-label">Milyen edzés érdekel?</label>
               <div class="choice-pills" data-choice-group="program">
                 <button type="button" class="choice-pill is-selected" data-value="Egyéni oktatás">Egyéni oktatás</button>
+                <button type="button" class="choice-pill" data-value="Adogatógépes oktatás">Adogatógépes oktatás</button>
                 <button type="button" class="choice-pill" data-value="Páros / Kiscsoportos">Páros / Csoportos</button>
                 <button type="button" class="choice-pill" data-value="Gyermek & Junior">Gyermek &amp; Junior</button>
-                <button type="button" class="choice-pill" data-value="Első Szerva csomag">Első Szerva csomag</button>
+                <button type="button" class="choice-pill" data-value="Első ütések csomag">Első ütések csomag</button>
               </div>
               <input type="hidden" name="program" id="inputProgram" value="Egyéni oktatás" />
             </div>
