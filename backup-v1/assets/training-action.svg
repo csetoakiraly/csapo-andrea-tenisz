@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B84A32"/>
+      <stop offset="65%" stop-color="#8C3320"/>
+      <stop offset="100%" stop-color="#0E241C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#tbg)"/>
+  <line x1="0" y1="680" x2="1200" y2="420" stroke="#F6F2EA" stroke-width="10" stroke-opacity="0.82"/>
+  <line x1="160" y1="0" x2="540" y2="900" stroke="#F6F2EA" stroke-width="5" stroke-opacity="0.45"/>
+  <!-- Dynamic forehand motion sweep -->
+  <path d="M120 710 C380 490, 620 340, 1020 210" stroke="#D4F238" stroke-width="7" stroke-linecap="round" stroke-opacity="0.88"/>
+  <path d="M160 760 C430 560, 680 410, 1080 280" stroke="#F6F2EA" stroke-width="2" stroke-dasharray="12 14" stroke-opacity="0.5"/>
+  <circle cx="880" cy="256" r="46" fill="#D4F238"/>
+  <path d="M852 224 C874 242, 874 270, 852 288 M908 224 C886 242, 886 270, 908 288" stroke="#0C1F19" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Clay dust particles -->
+  <g fill="#F6F2EA" opacity="0.65">
+    <circle cx="770" cy="310" r="6"/><circle cx="740" cy="340" r="4"/><circle cx="805" cy="330" r="5"/>
+    <circle cx="690" cy="370" r="3"/><circle cx="835" cy="295" r="3.5"/><circle cx="720" cy="315" r="2.5"/>
+  </g>
+</svg>

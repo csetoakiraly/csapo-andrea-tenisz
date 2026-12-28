@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C6553B"/>
+      <stop offset="100%" stop-color="#9A3B26"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#dbg)"/>
+  <!-- Fresh white baseline across diagonal -->
+  <line x1="-60" y1="540" x2="1260" y2="260" stroke="#F6F2EA" stroke-width="24"/>
+  <!-- Three crisp tennis balls with warm shadows -->
+  <g>
+    <ellipse cx="430" cy="485" rx="68" ry="22" fill="#5D1E12" opacity="0.45"/>
+    <circle cx="400" cy="430" r="62" fill="#D4F238"/>
+    <path d="M362 386 C392 412, 392 448, 362 474 M438 386 C408 412, 408 448, 438 474" stroke="#0C1F19" stroke-width="5" stroke-linecap="round"/>
+
+    <ellipse cx="620" cy="445" rx="68" ry="22" fill="#5D1E12" opacity="0.45"/>
+    <circle cx="590" cy="390" r="62" fill="#D4F238"/>
+    <path d="M552 346 C582 372, 582 408, 552 434 M628 346 C598 372, 598 408, 628 434" stroke="#0C1F19" stroke-width="5" stroke-linecap="round"/>
+
+    <ellipse cx="810" cy="405" rx="68" ry="22" fill="#5D1E12" opacity="0.45"/>
+    <circle cx="780" cy="350" r="62" fill="#D4F238"/>
+    <path d="M742 306 C772 332, 772 368, 742 394 M818 306 C788 332, 788 368, 818 394" stroke="#0C1F19" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
