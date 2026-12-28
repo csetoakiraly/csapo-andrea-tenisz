@@ -1,12 +1,284 @@
 /* ==========================================================================
    ANDI TENISZ — CSAPÓ ANDREA TENISZEDZŐ
-   Lightweight Scroll Progress, Reveals, Counters & Ball-Machine Animation
+   Bilingual (HU / EN), Scroll Progress, Reveals, Ball Machine & Gallery
    ========================================================================== */
 
 (() => {
   'use strict';
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ------------------------------------------------------------------------
+     0. BILINGUAL I18N (HU / EN)
+  ------------------------------------------------------------------------ */
+  const translations = {
+    hu: {
+      pageTitle: 'Tenisz Hajdúszoboszlón – Csapó Andrea Teniszedző | ANDI TENISZ',
+      brandName: 'CSAPÓ ANDREA',
+      brandRole: 'TENISZEDZŐ',
+      navAbout: 'Rólam',
+      navPricing: 'Árlista',
+      mobilePricing: 'Edzések & Árlista',
+      navGallery: 'Galéria',
+      navContact: 'Kapcsolat',
+      heroEyebrow: 'ANDI TENISZ · HAJDÚSZOBOSZLÓ',
+      heroTitle1: 'Tenisz Hajdúszoboszlón –',
+      heroTitle2: '<em>női edzővel,</em> minden korosztálynak',
+      heroLead: '<strong>Csapó Andrea</strong> vagyok, tenisz sportedző. Női edzőként, közel 20 év versenyzői tapasztalattal várom a teniszezni vágyó gyermekeket és felnőtteket egyéni és csoportos edzéseken Hajdúszoboszlón.',
+      heroCtaPrices: 'Árlista megtekintése',
+      heroCtaContact: 'Kapcsolat',
+      portraitName: 'Csapó Andrea',
+      portraitRole: 'Tenisz sportedző · Hajdúszoboszló',
+      aboutTag1: 'BEMUTATKOZÁS',
+      aboutTitle: 'A tenisz számomra több mint sport: <em>szenvedély,</em> folyamatos fejlődés és életforma.',
+      aboutP1: 'Közel 20 év versenyzői tapasztalat áll mögöttem: fiatalon országos versenyeken szerepeltem, később pedig a felnőtt női I. osztályban is játszottam. A versenysport mellett tenisz sportedzői képesítést szereztem.',
+      aboutP2: 'A sport megtanított a kitartásra, a fegyelemre, a koncentrációra és a mentális felkészültség fontosságára — ezeket az értékeket edzőként is továbbadom tanítványaimnak.',
+      aboutP3: 'Gyermekekkel és felnőttekkel egyaránt foglalkozom. Szeretettel várlak akkor is, ha most ismerkedsz a tenisszel, ha szabadidős, amatőr szinten játszanál, vagy ha kisebb csoportban szeretsz sportolni. Hiszek a türelmes, személyre szabott oktatásban — nálam a kezdő lépések és a közös játék öröme éppolyan fontos, mint a folyamatos fejlődés.',
+      statYearsUnit: 'év',
+      stat1Label: 'versenyzői tapasztalat',
+      stat2Num: 'I. osztály',
+      stat2Label: 'felnőtt női & országos múlt',
+      stat3Num: 'Sportedző',
+      stat3Label: 'gyermek & felnőtt oktatás',
+      pricingTag: 'ÁRLISTA',
+      pricingTitle: 'Edzések és <em>árak.</em>',
+      machineBadge: 'ÚJDONSÁG!',
+      machineMeta: 'ADOGATÓGÉPES OKTATÁS',
+      machineTitle: 'Adogatógépes teniszoktatás',
+      machineDesc1: 'Az adogatógép segítségével ugyanazt a labdát akár <strong>100 alkalommal</strong> is megütheted — mindig pontosan ugyanarra a helyre kapod. A sebességet közösen állítjuk be, így lassabb és gyorsabb tempóban is gyakorolhatsz.',
+      machineDesc2: 'Ez lehetőséget ad arra, hogy alaposan megfigyeljük és javítsuk az ütőmozdulataidat. <strong>Én végig melletted leszek, figyelem a technikádat és segítek a fejlődésben!</strong>',
+      machineUnit: '/ 60 perc (+ pályadíj)',
+      machineRepLabel: 'ISMÉTLÉS',
+      speedSlow: 'Lassabb',
+      speedMedium: 'Közepes',
+      speedFast: 'Gyors',
+      speedSlowLabel: 'LASSABB TEMPÓ',
+      speedMediumLabel: 'KÖZEPES TEMPÓ',
+      speedFastLabel: 'GYORS TEMPÓ',
+      card1Title: 'Egyéni teniszoktatás',
+      meta60Min: '60 PERC',
+      card1Row1: 'Egyéni edzés',
+      card1Row2: 'Egyéni edzés adogatógéppel',
+      card2Title: 'Felnőtt csoportos oktatás',
+      meta2to4: '2–4 FŐ',
+      card2Row: '2–4 fő esetén',
+      card2Price: '8 000 Ft / fő / alkalom',
+      card2Note: 'Pályadíj a résztvevők között megosztva.',
+      card3Title: 'Gyermek csoportos oktatás',
+      meta2to6: '2–6 FŐ',
+      tier2: '2 fő',
+      tier2Price: '4 000 Ft / fő',
+      tier3: '3 fő',
+      tier3Price: '3 500 Ft / fő',
+      tier4: '4 fő',
+      tier4Price: '3 000 Ft / fő',
+      tier56: '5–6 fő',
+      tier56Price: '2 500 Ft / fő',
+      card4Title: '„Első ütések” csomag',
+      card4Badge: '4 ALKALOM · KEZDŐKNEK',
+      card4Winter: 'Téli ár · 2027.04.01-ig',
+      card4Spring: 'Április 1-től',
+      card4Note: 'Tartalmazza a 4 oktatást, az ütőt, a labdákat, a pályahasználatot és az adogatógép használatát.',
+      passesTitle: 'Edzésbérletek',
+      passesMeta: '5 / 10 ALKALOM',
+      pass5: '5 alkalmas bérlet',
+      pass10: '10 alkalmas bérlet',
+      price7000: '7 000 Ft',
+      price8000: '8 000 Ft',
+      price33000: '33 000 Ft',
+      price65000: '65 000 Ft',
+      price49990: '49 990 Ft',
+      price39990: '39 990 Ft',
+      courtFeeTitle: 'Pályadíj',
+      courtFeeMeta: 'KÜLÖN FIZETENDŐ',
+      courtWinter: 'Téli pályadíj',
+      courtWinterPrice: '7 000 Ft / alkalom',
+      courtSummer: 'Nyári pályadíj',
+      courtSummerPrice: '4 000 Ft / alkalom',
+      courtFeeNote: 'A pályadíj az oktatási díjon felül fizetendő, csoportos edzésnél a résztvevők között megosztva.',
+      galleryTag1: 'GALÉRIA',
+      galleryTag2: 'EDZÉSEINK',
+      galleryTitle: 'Pillanatok a <em>pályáról.</em>',
+      galleryHint: 'Kattints bármelyik képre a nagyításhoz',
+      contactTag: 'KAPCSOLAT',
+      contactTitle: 'Találkozzunk a <em>pályán!</em>',
+      contactLead: 'Találkozzunk a pályán, és hozzuk ki együtt a legtöbbet a játékból! <strong>Várlak szeretettel Hajdúszoboszlón</strong> — írj vagy hívj bátran időpont-egyeztetéshez!',
+      contactCoachLabel: 'TENISZEDZŐ',
+      contactCoachVal: 'Csapó Andrea · Sportedző',
+      contactLocLabel: 'HELYSZÍN',
+      contactPhoneLabel: 'TELEFON',
+      mapTag: 'PÁLYA · MINTA TÉRKÉP',
+      mapTitle: 'Hol találod a pályát?',
+      mapAddress: '4200 Hajdúszoboszló, Teniszpálya (minta cím)',
+      mapNote: 'Szabadtéri salakpálya és téli fedett csarnok — a pontos utcacím hamarosan frissül.',
+      mapBtn: 'Útvonaltervezés',
+      footerTagline: 'Fejlődj, játssz, élvezd a teniszt!',
+      footerCopy: '© 2026 Csapó Andrea · Teniszedző · Hajdúszoboszló',
+      footerTop: 'Vissza a tetejére ↑'
+    },
+    en: {
+      pageTitle: 'Tennis in Hajdúszoboszló – Andrea Csapó Tennis Coach | ANDI TENISZ',
+      brandName: 'ANDREA CSAPÓ',
+      brandRole: 'TENNIS COACH',
+      navAbout: 'About',
+      navPricing: 'Pricing',
+      mobilePricing: 'Lessons & Pricing',
+      navGallery: 'Gallery',
+      navContact: 'Contact',
+      heroEyebrow: 'ANDI TENISZ · HAJDÚSZOBOSZLÓ',
+      heroTitle1: 'Tennis in Hajdúszoboszló –',
+      heroTitle2: '<em>with a female coach,</em> for all ages',
+      heroLead: 'I am <strong>Andrea Csapó</strong>, a certified tennis coach. As a female coach with nearly 20 years of competitive experience, I welcome children and adults for individual and group tennis lessons in Hajdúszoboszló.',
+      heroCtaPrices: 'View Pricing',
+      heroCtaContact: 'Contact',
+      portraitName: 'Andrea Csapó',
+      portraitRole: 'Certified Tennis Coach · Hajdúszoboszló',
+      aboutTag1: 'ABOUT ME',
+      aboutTitle: 'Tennis is more than a sport to me: <em>passion,</em> continuous growth and a way of life.',
+      aboutP1: 'I bring nearly 20 years of competitive playing experience: I competed in national tournaments in my youth and later played in the Hungarian Women’s 1st Division. Alongside competitive tennis, I earned my official tennis coaching certification.',
+      aboutP2: 'The sport taught me perseverance, discipline, focus, and mental readiness — core values I strive to pass on to every student on court.',
+      aboutP3: 'I coach both children and adults. You are warmly welcome whether you are picking up a racket for the first time, playing recreationally, or enjoying small-group sessions. I believe in patient, personalized coaching where taking your first steps and enjoying the game matter just as much as steady improvement.',
+      statYearsUnit: 'yrs',
+      stat1Label: 'competitive playing experience',
+      stat2Num: '1st Div.',
+      stat2Label: 'women’s league & national events',
+      stat3Num: 'Certified',
+      stat3Label: 'kids & adult tennis coach',
+      pricingTag: 'PRICING',
+      pricingTitle: 'Lessons &amp; <em>pricing.</em>',
+      machineBadge: 'NEW!',
+      machineMeta: 'BALL MACHINE TRAINING',
+      machineTitle: 'Ball-Machine Tennis Coaching',
+      machineDesc1: 'With the ball machine, you can hit the exact same shot up to <strong>100 times</strong>, delivered to the exact same spot every time. We adjust the pace together so you can practice at slower or faster speeds.',
+      machineDesc2: 'This lets us closely observe and refine every stroke. <strong>I am right beside you throughout the session, watching your technique and helping you improve!</strong>',
+      machineUnit: '/ 60 min (+ court fee)',
+      machineRepLabel: 'REPS',
+      speedSlow: 'Slower',
+      speedMedium: 'Medium',
+      speedFast: 'Faster',
+      speedSlowLabel: 'SLOWER PACE',
+      speedMediumLabel: 'MEDIUM PACE',
+      speedFastLabel: 'FASTER PACE',
+      card1Title: 'Individual Coaching',
+      meta60Min: '60 MIN',
+      card1Row1: 'Private lesson',
+      card1Row2: 'Private lesson with ball machine',
+      card2Title: 'Adult Group Lessons',
+      meta2to4: '2–4 PLAYERS',
+      card2Row: 'For 2–4 players',
+      card2Price: '8 000 HUF / person / session',
+      card2Note: 'Court fee split among participants.',
+      card3Title: 'Kids Group Lessons',
+      meta2to6: '2–6 PLAYERS',
+      tier2: '2 kids',
+      tier2Price: '4 000 HUF / player',
+      tier3: '3 kids',
+      tier3Price: '3 500 HUF / player',
+      tier4: '4 kids',
+      tier4Price: '3 000 HUF / player',
+      tier56: '5–6 kids',
+      tier56Price: '2 500 HUF / player',
+      card4Title: '“First Strokes” Package',
+      card4Badge: '4 SESSIONS · BEGINNERS',
+      card4Winter: 'Winter rate · until Apr 1, 2027',
+      card4Spring: 'From April 1',
+      card4Note: 'Includes 4 lessons, racket, balls, court fee, and ball-machine access.',
+      passesTitle: 'Lesson Passes',
+      passesMeta: '5 / 10 SESSIONS',
+      pass5: '5-session pass',
+      pass10: '10-session pass',
+      price7000: '7 000 HUF',
+      price8000: '8 000 HUF',
+      price33000: '33 000 HUF',
+      price65000: '65 000 HUF',
+      price49990: '49 990 HUF',
+      price39990: '39 990 HUF',
+      courtFeeTitle: 'Court Fee',
+      courtFeeMeta: 'PAID SEPARATELY',
+      courtWinter: 'Winter court fee',
+      courtWinterPrice: '7 000 HUF / session',
+      courtSummer: 'Summer court fee',
+      courtSummerPrice: '4 000 HUF / session',
+      courtFeeNote: 'Paid in addition to coaching fees; split among participants in group sessions.',
+      galleryTag1: 'GALLERY',
+      galleryTag2: 'ON COURT',
+      galleryTitle: 'Moments on <em>court.</em>',
+      galleryHint: 'Click any photo to enlarge',
+      contactTag: 'CONTACT',
+      contactTitle: 'See you on <em>court!</em>',
+      contactLead: 'Let’s meet on court and bring out the best in your game! <strong>I look forward to welcoming you in Hajdúszoboszló</strong> — feel free to email or call to book your session.',
+      contactCoachLabel: 'TENNIS COACH',
+      contactCoachVal: 'Andrea Csapó · Certified Coach',
+      contactLocLabel: 'LOCATION',
+      contactPhoneLabel: 'PHONE',
+      mapTag: 'COURT · SAMPLE MAP',
+      mapTitle: 'Where to find the court?',
+      mapAddress: '4200 Hajdúszoboszló, Tennis Court (sample address)',
+      mapNote: 'Outdoor clay courts & winter indoor hall — exact street address coming soon.',
+      mapBtn: 'Get Directions',
+      footerTagline: 'Improve, play, enjoy tennis!',
+      footerCopy: '© 2026 Andrea Csapó · Tennis Coach · Hajdúszoboszló',
+      footerTop: 'Back to top ↑'
+    }
+  };
+
+  let currentLang = 'hu';
+  let currentSpeed = 'medium';
+  const langBtns = document.querySelectorAll('[data-lang-btn]');
+  const machineSpeedLabel = document.getElementById('machineSpeedLabel');
+
+  function updateMachineSpeedText() {
+    if (!machineSpeedLabel) return;
+    const dict = translations[currentLang] || translations.hu;
+    const map = {
+      slow: dict.speedSlowLabel,
+      medium: dict.speedMediumLabel,
+      fast: dict.speedFastLabel
+    };
+    machineSpeedLabel.textContent = map[currentSpeed] || dict.speedMediumLabel;
+  }
+
+  function applyLanguage(lang) {
+    const dict = translations[lang] || translations.hu;
+    currentLang = lang === 'en' ? 'en' : 'hu';
+    document.documentElement.lang = currentLang;
+    document.title = dict.pageTitle;
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.dataset.i18n;
+      if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+
+    document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+      const key = el.dataset.i18nHtml;
+      if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+
+    langBtns.forEach((btn) => {
+      const active = btn.dataset.langBtn === currentLang;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+
+    updateMachineSpeedText();
+
+    try {
+      localStorage.setItem('andi-tenisz-lang', currentLang);
+    } catch (_) {
+      // ignore storage errors in restricted contexts
+    }
+  }
+
+  langBtns.forEach((btn) => {
+    btn.addEventListener('click', () => applyLanguage(btn.dataset.langBtn));
+  });
+
+  try {
+    const saved = localStorage.getItem('andi-tenisz-lang');
+    if (saved === 'en' || saved === 'hu') applyLanguage(saved);
+  } catch (_) {
+    // default Hungarian
+  }
 
   /* ------------------------------------------------------------------------
      1. NAVBAR, SCROLL PROGRESS & MOBILE MENU
@@ -117,17 +389,15 @@
   const machineBall = document.getElementById('machineBall');
   const machineRipple = document.getElementById('machineRipple');
   const machineRepCount = document.getElementById('machineRepCount');
-  const machineSpeedLabel = document.getElementById('machineSpeedLabel');
   const machineSpeedBtns = document.querySelectorAll('[data-machine-speed]');
 
   if (machineViz && machineBall) {
     const speedPresets = {
-      slow: { duration: 1950, pause: 550, label: 'LASSABB TEMPÓ' },
-      medium: { duration: 1250, pause: 340, label: 'KÖZEPES TEMPÓ' },
-      fast: { duration: 760, pause: 210, label: 'GYORS TEMPÓ' }
+      slow: { duration: 1950, pause: 550 },
+      medium: { duration: 1250, pause: 340 },
+      fast: { duration: 760, pause: 210 }
     };
 
-    let currentSpeed = 'medium';
     let rep = 1;
     let cycleStart = performance.now();
     let landedThisCycle = false;
@@ -140,7 +410,7 @@
         cycleStart = performance.now();
         landedThisCycle = false;
         machineSpeedBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
-        if (machineSpeedLabel) machineSpeedLabel.textContent = speedPresets[key].label;
+        updateMachineSpeedText();
       });
     });
 
@@ -188,7 +458,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. MINIMALIST EDITORIAL GALLERY RAIL & LIGHTBOX
+     4. MINIMALIST EDITORIAL GALLERY RAIL & NON-WRAPPING LIGHTBOX
   ------------------------------------------------------------------------ */
   const galleryRail = document.getElementById('galleryRail');
   const galleryPrev = document.getElementById('galleryPrev');
@@ -229,7 +499,7 @@
     if (galleryPrev) galleryPrev.addEventListener('click', () => scrollRailBy(-1));
     if (galleryNext) galleryNext.addEventListener('click', () => scrollRailBy(1));
 
-    // Smooth mouse-drag scrolling on desktop (distinguishes click vs drag)
+    // Smooth mouse-drag scrolling on desktop
     let isDown = false;
     let startX = 0;
     let startLeft = 0;
@@ -257,7 +527,7 @@
       setTimeout(() => { dragged = false; }, 50);
     });
 
-    // Lightbox viewer
+    // Non-wrapping Lightbox viewer
     let activeLightboxIdx = 0;
 
     function renderLightbox(index) {
@@ -303,7 +573,6 @@
         if (e.target === lightbox) closeLightbox();
       });
 
-      // Touch swipe inside lightbox
       let touchStartX = 0;
       lightbox.addEventListener('touchstart', (e) => {
         touchStartX = e.changedTouches[0].clientX;

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Csapó Andrea — Teniszedző | ANDI TENISZ · Hajdúszoboszló</title>
-  <meta name="description" content="Csapó Andrea tenisz sportedző bemutatkozó oldala és árlistája Hajdúszoboszlón. Egyéni, adogatógépes, felnőtt és gyermek csoportos teniszoktatás." />
+  <title>Tenisz Hajdúszoboszlón – Csapó Andrea Teniszedző | ANDI TENISZ</title>
+  <meta name="description" content="Csapó Andrea tenisz sportedző — női edzőként, közel 20 év versenyzői tapasztalattal egyéni és csoportos teniszoktatás gyermekeknek és felnőtteknek Hajdúszoboszlón." />
 
   <!-- Google Fonts (teljes magyar latin-ext ékezet-támogatással: ő, ű) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -37,22 +37,29 @@
           </svg>
         </span>
         <span class="brand__text">
-          <span class="brand__name">CSAPÓ ANDREA</span>
-          <span class="brand__role">TENISZEDZŐ</span>
+          <span class="brand__name" data-i18n="brandName">CSAPÓ ANDREA</span>
+          <span class="brand__role" data-i18n="brandRole">TENISZEDZŐ</span>
         </span>
       </a>
 
       <nav class="nav-links" aria-label="Fő navigáció">
-        <a href="#rolam" class="nav-link">Rólam</a>
-        <a href="#arak" class="nav-link">Árlista</a>
-        <a href="#galeria" class="nav-link">Galéria</a>
-        <a href="#kapcsolat" class="nav-link">Kapcsolat</a>
+        <a href="#rolam" class="nav-link" data-i18n="navAbout">Rólam</a>
+        <a href="#arak" class="nav-link" data-i18n="navPricing">Árlista</a>
+        <a href="#galeria" class="nav-link" data-i18n="navGallery">Galéria</a>
+        <a href="#kapcsolat" class="nav-link" data-i18n="navContact">Kapcsolat</a>
       </nav>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Menü megnyitása" aria-expanded="false">
-        <span></span>
-        <span></span>
-      </button>
+      <div class="navbar__right">
+        <div class="lang-switch" role="group" aria-label="Nyelvválasztás / Language">
+          <button type="button" class="lang-switch__btn is-active" data-lang-btn="hu" aria-pressed="true">HU</button>
+          <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Menü megnyitása" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -61,10 +68,10 @@
     <div class="mobile-drawer__inner">
       <div class="mobile-drawer__tag">ANDI TENISZ · HAJDÚSZOBOSZLÓ</div>
       <nav class="mobile-drawer__nav">
-        <a href="#rolam" class="mobile-drawer__link"><span>01</span> Rólam</a>
-        <a href="#arak" class="mobile-drawer__link"><span>02</span> Edzések &amp; Árlista</a>
-        <a href="#galeria" class="mobile-drawer__link"><span>03</span> Galéria</a>
-        <a href="#kapcsolat" class="mobile-drawer__link mobile-drawer__link--accent"><span>04</span> Kapcsolat</a>
+        <a href="#rolam" class="mobile-drawer__link"><span>01</span> <em data-i18n="navAbout">Rólam</em></a>
+        <a href="#arak" class="mobile-drawer__link"><span>02</span> <em data-i18n="mobilePricing">Edzések &amp; Árlista</em></a>
+        <a href="#galeria" class="mobile-drawer__link"><span>03</span> <em data-i18n="navGallery">Galéria</em></a>
+        <a href="#kapcsolat" class="mobile-drawer__link mobile-drawer__link--accent"><span>04</span> <em data-i18n="navContact">Kapcsolat</em></a>
       </nav>
     </div>
   </div>
@@ -86,23 +93,22 @@
       </div>
 
       <div class="container hero__content">
-        <p class="hero__eyebrow hero-enter" style="--delay: 0.06s">
+        <p class="hero__eyebrow hero-enter" style="--delay: 0.06s" data-i18n="heroEyebrow">
           ANDI TENISZ · HAJDÚSZOBOSZLÓ
         </p>
 
         <h1 class="hero__title">
-          <span class="line-mask"><span class="line-inner hero-enter" style="--delay: 0.14s">Fejlődj, játssz,</span></span>
-          <span class="line-mask"><span class="line-inner hero-enter" style="--delay: 0.24s"><em>élvezd</em> a teniszt!</span></span>
+          <span class="line-mask"><span class="line-inner hero-enter" style="--delay: 0.14s" data-i18n="heroTitle1">Tenisz Hajdúszoboszlón –</span></span>
+          <span class="line-mask"><span class="line-inner hero-enter" style="--delay: 0.24s" data-i18n-html="heroTitle2"><em>női edzővel,</em> minden korosztálynak</span></span>
         </h1>
 
-        <p class="hero__lead hero-enter" style="--delay: 0.36s">
-          <strong>Csapó Andrea</strong> vagyok, tenisz sportedző — közel 20 év versenyzői
-          tapasztalattal várok gyermekeket és felnőtteket egyéni és csoportos edzésekre.
+        <p class="hero__lead hero-enter" style="--delay: 0.36s" data-i18n-html="heroLead">
+          <strong>Csapó Andrea</strong> vagyok, tenisz sportedző. Női edzőként, közel 20 év versenyzői tapasztalattal várom a teniszezni vágyó gyermekeket és felnőtteket egyéni és csoportos edzéseken Hajdúszoboszlón.
         </p>
 
         <div class="hero__actions hero-enter" style="--delay: 0.46s">
-          <a href="#arak" class="btn btn--primary">Árlista megtekintése</a>
-          <a href="#kapcsolat" class="btn btn--ghost">Kapcsolat</a>
+          <a href="#arak" class="btn btn--primary" data-i18n="heroCtaPrices">Árlista megtekintése</a>
+          <a href="#kapcsolat" class="btn btn--ghost" data-i18n="heroCtaContact">Kapcsolat</a>
         </div>
       </div>
 
@@ -128,35 +134,35 @@
               />
             </div>
             <div class="portrait-badge">
-              <strong>Csapó Andrea</strong>
-              <span>Tenisz sportedző · Hajdúszoboszló</span>
+              <strong data-i18n="portraitName">Csapó Andrea</strong>
+              <span data-i18n="portraitRole">Tenisz sportedző · Hajdúszoboszló</span>
             </div>
           </div>
         </div>
 
         <div class="about__body">
           <div class="section-tag reveal">
-            <span>BEMUTATKOZÁS</span>
+            <span data-i18n="aboutTag1">BEMUTATKOZÁS</span>
             <span class="section-tag__line" aria-hidden="true"></span>
-            <span>CSAPÓ ANDREA</span>
+            <span data-i18n="brandName">CSAPÓ ANDREA</span>
           </div>
 
-          <h2 class="section-title reveal">
+          <h2 class="section-title reveal" data-i18n-html="aboutTitle">
             A tenisz számomra több mint sport: <em>szenvedély,</em> folyamatos fejlődés és életforma.
           </h2>
 
           <div class="about__copy reveal">
-            <p>
+            <p data-i18n="aboutP1">
               Közel 20 év versenyzői tapasztalat áll mögöttem: fiatalon országos
               versenyeken szerepeltem, később pedig a felnőtt női I. osztályban is
               játszottam. A versenysport mellett tenisz sportedzői képesítést szereztem.
             </p>
-            <p>
+            <p data-i18n="aboutP2">
               A sport megtanított a kitartásra, a fegyelemre, a koncentrációra és a
               mentális felkészültség fontosságára — ezeket az értékeket edzőként is
               továbbadom tanítványaimnak.
             </p>
-            <p>
+            <p data-i18n="aboutP3">
               Gyermekekkel és felnőttekkel egyaránt foglalkozom. Szeretettel várlak
               akkor is, ha most ismerkedsz a tenisszel, ha szabadidős, amatőr szinten
               játszanál, vagy ha kisebb csoportban szeretsz sportolni. Hiszek a
@@ -167,16 +173,16 @@
 
           <div class="stats-row reveal">
             <div class="stat-item">
-              <div class="stat-item__num">~<span class="counter" data-target="20">0</span> év</div>
-              <div class="stat-item__label">versenyzői tapasztalat</div>
+              <div class="stat-item__num">~<span class="counter" data-target="20">0</span> <span data-i18n="statYearsUnit">év</span></div>
+              <div class="stat-item__label" data-i18n="stat1Label">versenyzői tapasztalat</div>
             </div>
             <div class="stat-item">
-              <div class="stat-item__num">I. osztály</div>
-              <div class="stat-item__label">felnőtt női &amp; országos múlt</div>
+              <div class="stat-item__num" data-i18n="stat2Num">I. osztály</div>
+              <div class="stat-item__label" data-i18n="stat2Label">felnőtt női &amp; országos múlt</div>
             </div>
             <div class="stat-item">
-              <div class="stat-item__num">Sportedző</div>
-              <div class="stat-item__label">gyermek &amp; felnőtt oktatás</div>
+              <div class="stat-item__num" data-i18n="stat3Num">Sportedző</div>
+              <div class="stat-item__label" data-i18n="stat3Label">gyermek &amp; felnőtt oktatás</div>
             </div>
           </div>
         </div>
@@ -192,31 +198,31 @@
           <div class="section-tag reveal">
             <span>ANDI TENISZ</span>
             <span class="section-tag__line" aria-hidden="true"></span>
-            <span>ÁRLISTA</span>
+            <span data-i18n="pricingTag">ÁRLISTA</span>
           </div>
-          <h2 class="section-title reveal">Edzések és <em>árak.</em></h2>
+          <h2 class="section-title reveal" data-i18n-html="pricingTitle">Edzések és <em>árak.</em></h2>
         </div>
 
         <!-- ÚJDONSÁG: Adogatógépes teniszoktatás -->
         <article class="spotlight-card reveal">
           <div class="spotlight-card__content">
             <div class="spotlight-card__head">
-              <span class="badge badge--gold">ÚJDONSÁG!</span>
-              <span class="spotlight-card__meta">ADOGATÓGÉPES OKTATÁS</span>
+              <span class="badge badge--gold" data-i18n="machineBadge">ÚJDONSÁG!</span>
+              <span class="spotlight-card__meta" data-i18n="machineMeta">ADOGATÓGÉPES OKTATÁS</span>
             </div>
 
-            <h3 class="spotlight-card__title">Adogatógépes teniszoktatás</h3>
+            <h3 class="spotlight-card__title" data-i18n="machineTitle">Adogatógépes teniszoktatás</h3>
 
-            <p class="spotlight-card__desc">
+            <p class="spotlight-card__desc" data-i18n-html="machineDesc1">
               Az adogatógép segítségével ugyanazt a labdát akár <strong>100 alkalommal</strong> is megütheted — mindig pontosan ugyanarra a helyre kapod. A sebességet közösen állítjuk be, így lassabb és gyorsabb tempóban is gyakorolhatsz.
             </p>
-            <p class="spotlight-card__desc">
+            <p class="spotlight-card__desc" data-i18n-html="machineDesc2">
               Ez lehetőséget ad arra, hogy alaposan megfigyeljük és javítsuk az ütőmozdulataidat. <strong>Én végig melletted leszek, figyelem a technikádat és segítek a fejlődésben!</strong>
             </p>
 
             <div class="spotlight-card__price">
-              <span class="spotlight-card__amount">8 000 Ft</span>
-              <span class="spotlight-card__unit">/ 60 perc (+ pályadíj)</span>
+              <span class="spotlight-card__amount" data-i18n="price8000">8 000 Ft</span>
+              <span class="spotlight-card__unit" data-i18n="machineUnit">/ 60 perc (+ pályadíj)</span>
             </div>
           </div>
 
@@ -224,7 +230,7 @@
           <div class="machine-viz" id="machineViz">
             <div class="machine-viz__top">
               <span class="machine-viz__status" id="machineSpeedLabel">KÖZEPES TEMPÓ</span>
-              <span class="machine-viz__rep">ISMÉTLÉS <strong id="machineRepCount">001</strong> / 100</span>
+              <span class="machine-viz__rep"><span data-i18n="machineRepLabel">ISMÉTLÉS</span> <strong id="machineRepCount">001</strong> / 100</span>
             </div>
 
             <svg class="machine-viz__svg" viewBox="0 0 380 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adogatógép labdaröppálya animáció">
@@ -260,9 +266,9 @@
             </svg>
 
             <div class="machine-controls" role="group" aria-label="Adogatógép tempó">
-              <button type="button" class="machine-speed-btn" data-machine-speed="slow">Lassabb</button>
-              <button type="button" class="machine-speed-btn is-active" data-machine-speed="medium">Közepes</button>
-              <button type="button" class="machine-speed-btn" data-machine-speed="fast">Gyors</button>
+              <button type="button" class="machine-speed-btn" data-machine-speed="slow" data-i18n="speedSlow">Lassabb</button>
+              <button type="button" class="machine-speed-btn is-active" data-machine-speed="medium" data-i18n="speedMedium">Közepes</button>
+              <button type="button" class="machine-speed-btn" data-machine-speed="fast" data-i18n="speedFast">Gyors</button>
             </div>
           </div>
         </article>
@@ -272,17 +278,17 @@
           <!-- 1. Egyéni teniszoktatás -->
           <article class="price-card reveal">
             <div class="price-card__head">
-              <h3>Egyéni teniszoktatás</h3>
-              <span class="price-card__meta">60 PERC</span>
+              <h3 data-i18n="card1Title">Egyéni teniszoktatás</h3>
+              <span class="price-card__meta" data-i18n="meta60Min">60 PERC</span>
             </div>
             <div class="price-rows">
               <div class="price-row">
-                <span>Egyéni edzés</span>
-                <strong>7 000 Ft</strong>
+                <span data-i18n="card1Row1">Egyéni edzés</span>
+                <strong data-i18n="price7000">7 000 Ft</strong>
               </div>
               <div class="price-row">
-                <span>Egyéni edzés adogatógéppel</span>
-                <strong>8 000 Ft</strong>
+                <span data-i18n="card1Row2">Egyéni edzés adogatógéppel</span>
+                <strong data-i18n="price8000">8 000 Ft</strong>
               </div>
             </div>
           </article>
@@ -290,40 +296,40 @@
           <!-- 2. Felnőtt csoportos oktatás -->
           <article class="price-card reveal" style="--delay: 0.08s">
             <div class="price-card__head">
-              <h3>Felnőtt csoportos oktatás</h3>
-              <span class="price-card__meta">2–4 FŐ</span>
+              <h3 data-i18n="card2Title">Felnőtt csoportos oktatás</h3>
+              <span class="price-card__meta" data-i18n="meta2to4">2–4 FŐ</span>
             </div>
             <div class="price-rows">
               <div class="price-row price-row--accent">
-                <span>2–4 fő esetén</span>
-                <strong>8 000 Ft / fő / alkalom</strong>
+                <span data-i18n="card2Row">2–4 fő esetén</span>
+                <strong data-i18n="card2Price">8 000 Ft / fő / alkalom</strong>
               </div>
             </div>
-            <p class="price-card__note">Pályadíj a résztvevők között megosztva.</p>
+            <p class="price-card__note" data-i18n="card2Note">Pályadíj a résztvevők között megosztva.</p>
           </article>
 
           <!-- 3. Gyermek csoportos oktatás -->
           <article class="price-card reveal" style="--delay: 0.14s">
             <div class="price-card__head">
-              <h3>Gyermek csoportos oktatás</h3>
-              <span class="price-card__meta">2–6 FŐ</span>
+              <h3 data-i18n="card3Title">Gyermek csoportos oktatás</h3>
+              <span class="price-card__meta" data-i18n="meta2to6">2–6 FŐ</span>
             </div>
             <div class="tier-grid">
               <div class="tier-item">
-                <span>2 fő</span>
-                <strong>4 000 Ft / fő</strong>
+                <span data-i18n="tier2">2 fő</span>
+                <strong data-i18n="tier2Price">4 000 Ft / fő</strong>
               </div>
               <div class="tier-item">
-                <span>3 fő</span>
-                <strong>3 500 Ft / fő</strong>
+                <span data-i18n="tier3">3 fő</span>
+                <strong data-i18n="tier3Price">3 500 Ft / fő</strong>
               </div>
               <div class="tier-item">
-                <span>4 fő</span>
-                <strong>3 000 Ft / fő</strong>
+                <span data-i18n="tier4">4 fő</span>
+                <strong data-i18n="tier4Price">3 000 Ft / fő</strong>
               </div>
               <div class="tier-item">
-                <span>5–6 fő</span>
-                <strong>2 500 Ft / fő</strong>
+                <span data-i18n="tier56">5–6 fő</span>
+                <strong data-i18n="tier56Price">2 500 Ft / fő</strong>
               </div>
             </div>
           </article>
@@ -331,20 +337,20 @@
           <!-- 4. Első ütések csomag -->
           <article class="price-card price-card--featured reveal" style="--delay: 0.2s">
             <div class="price-card__head">
-              <h3>„Első ütések” csomag</h3>
-              <span class="badge badge--gold">4 ALKALOM · KEZDŐKNEK</span>
+              <h3 data-i18n="card4Title">„Első ütések” csomag</h3>
+              <span class="badge badge--gold" data-i18n="card4Badge">4 ALKALOM · KEZDŐKNEK</span>
             </div>
             <div class="season-prices">
               <div class="season-price season-price--primary">
-                <span>Téli ár · 2027.04.01-ig</span>
-                <strong>49 990 Ft</strong>
+                <span data-i18n="card4Winter">Téli ár · 2027.04.01-ig</span>
+                <strong data-i18n="price49990">49 990 Ft</strong>
               </div>
               <div class="season-price">
-                <span>Április 1-től</span>
-                <strong>39 990 Ft</strong>
+                <span data-i18n="card4Spring">Április 1-től</span>
+                <strong data-i18n="price39990">39 990 Ft</strong>
               </div>
             </div>
-            <p class="price-card__note price-card__note--light">
+            <p class="price-card__note price-card__note--light" data-i18n="card4Note">
               Tartalmazza a 4 oktatást, az ütőt, a labdákat, a pályahasználatot és az adogatógép használatát.
             </p>
           </article>
@@ -354,37 +360,37 @@
         <div class="extras-grid">
           <article class="price-card reveal">
             <div class="price-card__head">
-              <h3>Edzésbérletek</h3>
-              <span class="price-card__meta">5 / 10 ALKALOM</span>
+              <h3 data-i18n="passesTitle">Edzésbérletek</h3>
+              <span class="price-card__meta" data-i18n="passesMeta">5 / 10 ALKALOM</span>
             </div>
             <div class="price-rows">
               <div class="price-row">
-                <span>5 alkalmas bérlet</span>
-                <strong>33 000 Ft</strong>
+                <span data-i18n="pass5">5 alkalmas bérlet</span>
+                <strong data-i18n="price33000">33 000 Ft</strong>
               </div>
               <div class="price-row">
-                <span>10 alkalmas bérlet</span>
-                <strong>65 000 Ft</strong>
+                <span data-i18n="pass10">10 alkalmas bérlet</span>
+                <strong data-i18n="price65000">65 000 Ft</strong>
               </div>
             </div>
           </article>
 
           <article class="price-card reveal" style="--delay: 0.08s">
             <div class="price-card__head">
-              <h3>Pályadíj</h3>
-              <span class="price-card__meta price-card__meta--amber">KÜLÖN FIZETENDŐ</span>
+              <h3 data-i18n="courtFeeTitle">Pályadíj</h3>
+              <span class="price-card__meta price-card__meta--amber" data-i18n="courtFeeMeta">KÜLÖN FIZETENDŐ</span>
             </div>
             <div class="price-rows">
               <div class="price-row">
-                <span>Téli pályadíj</span>
-                <strong>7 000 Ft / alkalom</strong>
+                <span data-i18n="courtWinter">Téli pályadíj</span>
+                <strong data-i18n="courtWinterPrice">7 000 Ft / alkalom</strong>
               </div>
               <div class="price-row">
-                <span>Nyári pályadíj</span>
-                <strong>4 000 Ft / alkalom</strong>
+                <span data-i18n="courtSummer">Nyári pályadíj</span>
+                <strong data-i18n="courtSummerPrice">4 000 Ft / alkalom</strong>
               </div>
             </div>
-            <p class="price-card__note">
+            <p class="price-card__note" data-i18n="courtFeeNote">
               A pályadíj az oktatási díjon felül fizetendő, csoportos edzésnél a résztvevők között megosztva.
             </p>
           </article>
@@ -400,11 +406,11 @@
         <div class="gallery__header">
           <div>
             <div class="section-tag section-tag--light reveal">
-              <span>GALÉRIA</span>
+              <span data-i18n="galleryTag1">GALÉRIA</span>
               <span class="section-tag__line" aria-hidden="true"></span>
-              <span>EDZÉSEINK</span>
+              <span data-i18n="galleryTag2">EDZÉSEINK</span>
             </div>
-            <h2 class="section-title section-title--light reveal">
+            <h2 class="section-title section-title--light reveal" data-i18n-html="galleryTitle">
               Pillanatok a <em>pályáról.</em>
             </h2>
           </div>
@@ -472,25 +478,25 @@
           <div class="gallery__progress" aria-hidden="true">
             <div class="gallery__progress-bar" id="galleryProgress"></div>
           </div>
-          <span class="gallery__hint">Kattints bármelyik képre a nagyításhoz</span>
+          <span class="gallery__hint" data-i18n="galleryHint">Kattints bármelyik képre a nagyításhoz</span>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SECTION 4: KAPCSOLAT (MATCHING REFERENCE SCREENSHOT)
+         SECTION 4: KAPCSOLAT & GOOGLE MAPS
     ========================================================= -->
     <section class="section section--ivory contact" id="kapcsolat">
       <div class="container contact__container">
         <div class="section-tag reveal">
           <span>MATCH POINT</span>
           <span class="section-tag__line" aria-hidden="true"></span>
-          <span>KAPCSOLAT</span>
+          <span data-i18n="contactTag">KAPCSOLAT</span>
         </div>
 
-        <h2 class="section-title reveal">Találkozzunk a <em>pályán!</em></h2>
+        <h2 class="section-title reveal" data-i18n-html="contactTitle">Találkozzunk a <em>pályán!</em></h2>
 
-        <p class="contact__lead reveal">
+        <p class="contact__lead reveal" data-i18n-html="contactLead">
           Találkozzunk a pályán, és hozzuk ki együtt a legtöbbet a játékból!
           <strong>Várlak szeretettel Hajdúszoboszlón</strong> — írj vagy hívj
           bátran időpont-egyeztetéshez!
@@ -508,8 +514,8 @@
             </div>
             <div class="contact-tile__divider" aria-hidden="true"></div>
             <div class="contact-tile__body">
-              <span class="contact-tile__label">TENISZEDZŐ</span>
-              <strong class="contact-tile__val">Csapó Andrea · Sportedző</strong>
+              <span class="contact-tile__label" data-i18n="contactCoachLabel">TENISZEDZŐ</span>
+              <strong class="contact-tile__val" data-i18n="contactCoachVal">Csapó Andrea · Sportedző</strong>
             </div>
           </div>
 
@@ -523,13 +529,13 @@
             </div>
             <div class="contact-tile__divider" aria-hidden="true"></div>
             <div class="contact-tile__body">
-              <span class="contact-tile__label">HELYSZÍN</span>
+              <span class="contact-tile__label" data-i18n="contactLocLabel">HELYSZÍN</span>
               <strong class="contact-tile__val">Hajdúszoboszló</strong>
             </div>
           </div>
 
           <!-- E-mail -->
-          <a href="mailto:hello@csapoandrea-tenisz.hu" class="contact-tile contact-tile--link">
+          <a href="mailto:csap.andika@gmail.com" class="contact-tile contact-tile--link">
             <div class="contact-tile__icon" aria-hidden="true">
               <svg viewBox="0 0 28 28" fill="none">
                 <rect x="4" y="7" width="20" height="14" rx="2.8" stroke="currentColor" stroke-width="1.7" />
@@ -538,13 +544,13 @@
             </div>
             <div class="contact-tile__divider" aria-hidden="true"></div>
             <div class="contact-tile__body">
-              <span class="contact-tile__label">E-MAIL (MINTA)</span>
-              <strong class="contact-tile__val">hello@csapoandrea-tenisz.hu</strong>
+              <span class="contact-tile__label">E-MAIL</span>
+              <strong class="contact-tile__val">csap.andika@gmail.com</strong>
             </div>
           </a>
 
           <!-- Telefon -->
-          <a href="tel:+36301234567" class="contact-tile contact-tile--link">
+          <a href="tel:+36704154210" class="contact-tile contact-tile--link">
             <div class="contact-tile__icon" aria-hidden="true">
               <svg viewBox="0 0 28 28" fill="none">
                 <path d="M8.5 5.5 C7.5 5.5 6.3 6.5 6 7.8 C5.5 10.6 7.4 15.1 10.1 17.9 C12.9 20.6 17.4 22.5 20.2 22 C21.5 21.7 22.5 20.5 22.5 19.5 L22.5 17.4 C22.5 16.7 22 16.1 21.3 15.9 L18.5 15.2 C17.9 15 17.2 15.2 16.8 15.7 L15.6 17 C13.7 16 12 14.3 11 12.4 L12.3 11.2 C12.8 10.8 13 10.1 12.8 9.5 L12.1 6.7 C11.9 6 11.3 5.5 10.6 5.5 Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
@@ -552,10 +558,49 @@
             </div>
             <div class="contact-tile__divider" aria-hidden="true"></div>
             <div class="contact-tile__body">
-              <span class="contact-tile__label">TELEFON (MINTA)</span>
-              <strong class="contact-tile__val">+36 30 123 4567</strong>
+              <span class="contact-tile__label" data-i18n="contactPhoneLabel">TELEFON</span>
+              <strong class="contact-tile__val">+36 70 415 4210</strong>
             </div>
           </a>
+        </div>
+
+        <!-- Minimalist Google Maps Location Card -->
+        <div class="map-card reveal" style="--delay: 0.1s">
+          <div class="map-card__info">
+            <span class="map-card__tag" data-i18n="mapTag">PÁLYA · MINTA TÉRKÉP</span>
+            <h3 class="map-card__title" data-i18n="mapTitle">Hol találod a pályát?</h3>
+            <p class="map-card__address">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 21 C12 21 18.5 14.8 18.5 9.8 A6.5 6.5 0 1 0 5.5 9.8 C5.5 14.8 12 21 12 21 Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <circle cx="12" cy="9.8" r="2.3" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+              <span data-i18n="mapAddress">4200 Hajdúszoboszló, Teniszpálya (minta cím)</span>
+            </p>
+            <p class="map-card__note" data-i18n="mapNote">
+              Szabadtéri salakpálya és téli fedett csarnok — a pontos utcacím hamarosan frissül.
+            </p>
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=Hajd%C3%BAszoboszl%C3%B3,+Hungary"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--navy map-card__btn"
+            >
+              <span data-i18n="mapBtn">Útvonaltervezés</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="map-card__frame">
+            <iframe
+              title="Hajdúszoboszló teniszpálya térkép"
+              src="https://maps.google.com/maps?q=Hajd%C3%BAszoboszl%C3%B3,+Hungary&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
         </div>
       </div>
     </section>
@@ -569,11 +614,11 @@
     <div class="container footer__inner">
       <div>
         <span class="footer__brand">ANDI TENISZ</span>
-        <p class="footer__tagline">Fejlődj, játssz, élvezd a teniszt!</p>
+        <p class="footer__tagline" data-i18n="footerTagline">Fejlődj, játssz, élvezd a teniszt!</p>
       </div>
       <div class="footer__meta">
-        <span>© 2026 Csapó Andrea · Teniszedző · Hajdúszoboszló</span>
-        <a href="#top" class="footer__top">Vissza a tetejére ↑</a>
+        <span data-i18n="footerCopy">© 2026 Csapó Andrea · Teniszedző · Hajdúszoboszló</span>
+        <a href="#top" class="footer__top" data-i18n="footerTop">Vissza a tetejére ↑</a>
       </div>
     </div>
   </footer>
