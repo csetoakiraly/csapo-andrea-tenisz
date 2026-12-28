@@ -186,4 +186,139 @@
       requestAnimationFrame(tickMachine);
     }
   }
+
+  /* ------------------------------------------------------------------------
+     4. MINIMALIST EDITORIAL GALLERY RAIL & LIGHTBOX
+  ------------------------------------------------------------------------ */
+  const galleryRail = document.getElementById('galleryRail');
+  const galleryPrev = document.getElementById('galleryPrev');
+  const galleryNext = document.getElementById('galleryNext');
+  const galleryCounter = document.getElementById('galleryCounter');
+  const galleryProgress = document.getElementById('galleryProgress');
+  const galleryCards = Array.from(document.querySelectorAll('.gallery-card'));
+
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCounter = document.getElementById('lightboxCounter');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+
+  if (galleryRail && galleryCards.length) {
+    const total = galleryCards.length;
+    const fmt = (n) => String(n).padStart(2, '0');
+
+    function updateGalleryProgress() {
+      const maxScroll = galleryRail.scrollWidth - galleryRail.clientWidth;
+      const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, galleryRail.scrollLeft / maxScroll)) : 0;
+      const currentIdx = Math.min(total, Math.max(1, Math.round(ratio * (total - 1)) + 1));
+
+      if (galleryCounter) galleryCounter.textContent = `${fmt(currentIdx)} / ${fmt(total)}`;
+      if (galleryProgress) galleryProgress.style.width = `${Math.max(10, ratio * 100)}%`;
+    }
+
+    galleryRail.addEventListener('scroll', updateGalleryProgress, { passive: true });
+    window.addEventListener('resize', updateGalleryProgress);
+    updateGalleryProgress();
+
+    function scrollRailBy(dir) {
+      const step = Math.min(galleryRail.clientWidth * 0.72, 480);
+      galleryRail.scrollBy({ left: dir * step, behavior: 'smooth' });
+    }
+
+    if (galleryPrev) galleryPrev.addEventListener('click', () => scrollRailBy(-1));
+    if (galleryNext) galleryNext.addEventListener('click', () => scrollRailBy(1));
+
+    // Smooth mouse-drag scrolling on desktop (distinguishes click vs drag)
+    let isDown = false;
+    let startX = 0;
+    let startLeft = 0;
+    let dragged = false;
+
+    galleryRail.addEventListener('mousedown', (e) => {
+      isDown = true;
+      dragged = false;
+      startX = e.pageX;
+      startLeft = galleryRail.scrollLeft;
+      galleryRail.classList.add('is-dragging');
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isDown) return;
+      const delta = e.pageX - startX;
+      if (Math.abs(delta) > 6) dragged = true;
+      galleryRail.scrollLeft = startLeft - delta;
+    });
+
+    window.addEventListener('mouseup', () => {
+      if (!isDown) return;
+      isDown = false;
+      galleryRail.classList.remove('is-dragging');
+      setTimeout(() => { dragged = false; }, 50);
+    });
+
+    // Lightbox viewer
+    let activeLightboxIdx = 0;
+
+    function renderLightbox(index) {
+      activeLightboxIdx = Math.max(0, Math.min(total - 1, index));
+      const img = galleryCards[activeLightboxIdx].querySelector('img');
+      if (lightboxImg && img) {
+        lightboxImg.src = img.getAttribute('src');
+        lightboxImg.alt = img.getAttribute('alt') || '';
+      }
+      if (lightboxCounter) {
+        lightboxCounter.textContent = `${fmt(activeLightboxIdx + 1)} / ${fmt(total)}`;
+      }
+      if (lightboxPrev) lightboxPrev.disabled = activeLightboxIdx === 0;
+      if (lightboxNext) lightboxNext.disabled = activeLightboxIdx === total - 1;
+    }
+
+    function openLightbox(index) {
+      if (!lightbox) return;
+      renderLightbox(index);
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      if (!lightbox || lightbox.hidden) return;
+      lightbox.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    galleryCards.forEach((card, i) => {
+      card.addEventListener('click', () => {
+        if (dragged) return;
+        openLightbox(i);
+      });
+    });
+
+    if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+    if (lightboxPrev) lightboxPrev.addEventListener('click', () => renderLightbox(activeLightboxIdx - 1));
+    if (lightboxNext) lightboxNext.addEventListener('click', () => renderLightbox(activeLightboxIdx + 1));
+
+    if (lightbox) {
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      // Touch swipe inside lightbox
+      let touchStartX = 0;
+      lightbox.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+      }, { passive: true });
+      lightbox.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 45) renderLightbox(activeLightboxIdx + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (!lightbox || lightbox.hidden) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') renderLightbox(activeLightboxIdx + 1);
+      if (e.key === 'ArrowLeft') renderLightbox(activeLightboxIdx - 1);
+    });
+  }
 })();

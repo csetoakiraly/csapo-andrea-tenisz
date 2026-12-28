@@ -45,6 +45,7 @@
       <nav class="nav-links" aria-label="Fő navigáció">
         <a href="#rolam" class="nav-link">Rólam</a>
         <a href="#arak" class="nav-link">Árlista</a>
+        <a href="#galeria" class="nav-link">Galéria</a>
         <a href="#kapcsolat" class="nav-link">Kapcsolat</a>
       </nav>
 
@@ -62,7 +63,8 @@
       <nav class="mobile-drawer__nav">
         <a href="#rolam" class="mobile-drawer__link"><span>01</span> Rólam</a>
         <a href="#arak" class="mobile-drawer__link"><span>02</span> Edzések &amp; Árlista</a>
-        <a href="#kapcsolat" class="mobile-drawer__link mobile-drawer__link--accent"><span>03</span> Kapcsolat</a>
+        <a href="#galeria" class="mobile-drawer__link"><span>03</span> Galéria</a>
+        <a href="#kapcsolat" class="mobile-drawer__link mobile-drawer__link--accent"><span>04</span> Kapcsolat</a>
       </nav>
     </div>
   </div>
@@ -391,7 +393,92 @@
     </section>
 
     <!-- =========================================================
-         SECTION 3: KAPCSOLAT (MATCHING REFERENCE SCREENSHOT)
+         SECTION 3: PILLANATOK A PÁLYÁRÓL (MINIMALIST GALÉRIA)
+    ========================================================= -->
+    <section class="section section--navy gallery" id="galeria">
+      <div class="container">
+        <div class="gallery__header">
+          <div>
+            <div class="section-tag section-tag--light reveal">
+              <span>GALÉRIA</span>
+              <span class="section-tag__line" aria-hidden="true"></span>
+              <span>EDZÉSEINK</span>
+            </div>
+            <h2 class="section-title section-title--light reveal">
+              Pillanatok a <em>pályáról.</em>
+            </h2>
+          </div>
+
+          <div class="gallery__controls reveal">
+            <span class="gallery__counter" id="galleryCounter">01 / 14</span>
+            <button type="button" class="gallery-btn" id="galleryPrev" aria-label="Előző fotók">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M5 12L11 6M5 12L11 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="gallery-btn" id="galleryNext" aria-label="Következő fotók">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Horizontal Editorial Filmstrip (drag, swipe, or click to enlarge) -->
+      <div class="gallery__rail reveal" id="galleryRail" tabindex="0" aria-label="Edzésfotók galéria">
+        <button type="button" class="gallery-card gallery-card--wide" data-lightbox-index="0" aria-label="Kép nagyítása: Csapó Andrea és junior tanítványai a hálónál">
+          <img src="assets/gallery/gallery-01.jpg" alt="Csapó Andrea és junior tanítványai a salakpálya hálójánál" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--tall" data-lightbox-index="1" aria-label="Kép nagyítása: Koncentrált ütésmozdulat a salakpályán">
+          <img src="assets/gallery/gallery-02.jpg" alt="Koncentrált ütésmozdulat a szabadtéri salakpályán" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--wide" data-lightbox-index="2" aria-label="Kép nagyítása: Csapó Andrea felnőtt tanítványaival a salakpályán">
+          <img src="assets/gallery/gallery-03.jpg" alt="Csapó Andrea felnőtt tanítványaival a salakpályán" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--wide" data-lightbox-index="3" aria-label="Kép nagyítása: Pontos labdatalálat junior edzésen">
+          <img src="assets/gallery/gallery-04.jpg" alt="Pontos labdatalálat junior edzésen" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--tall" data-lightbox-index="4" aria-label="Kép nagyítása: Téli fedett pályás gyermek edzés">
+          <img src="assets/gallery/gallery-05.jpg" alt="Téli fedett salakpályás junior edzés" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--wide" data-lightbox-index="5" aria-label="Kép nagyítása: Összepacsizás edzés közben">
+          <img src="assets/gallery/gallery-06.jpg" alt="Sportszerű összepacsizás edzés közben" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--wide" data-lightbox-index="6" aria-label="Kép nagyítása: Tenyeres felkészülés napsütéses pályán">
+          <img src="assets/gallery/gallery-07.jpg" alt="Tenyeres felkészülés napsütéses salakpályán" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--tall" data-lightbox-index="7" aria-label="Kép nagyítása: Fiatal teniszező a hálónál">
+          <img src="assets/gallery/gallery-08.jpg" alt="Fiatal teniszező a hálónál nyári edzésen" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--wide" data-lightbox-index="8" aria-label="Kép nagyítása: Dinamikus labdatalálat gyermek edzésen">
+          <img src="assets/gallery/gallery-09.jpg" alt="Dinamikus labdatalálat kiscsoportos gyermek edzésen" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--wide" data-lightbox-index="9" aria-label="Kép nagyítása: Vidám bemelegítő futás a pályán">
+          <img src="assets/gallery/gallery-10.jpg" alt="Vidám bemelegítő futás a teniszpálya mellett" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--tall" data-lightbox-index="10" aria-label="Kép nagyítása: Labdakosaras gyakorlás a salakpályán">
+          <img src="assets/gallery/gallery-11.jpg" alt="Labdakosaras gyakorlás a salakpályán" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--wide" data-lightbox-index="11" aria-label="Kép nagyítása: Kiscsoportos gyermek bemelegítés">
+          <img src="assets/gallery/gallery-12.jpg" alt="Gyermek kiscsoportos edzés bemelegítése" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--tall" data-lightbox-index="12" aria-label="Kép nagyítása: Gyermek kiscsoportos gyakorlás">
+          <img src="assets/gallery/gallery-13.jpg" alt="Gyermek csoportos gyakorlás ütővel és labdakosárral" loading="lazy" />
+        </button>
+        <button type="button" class="gallery-card gallery-card--tall" data-lightbox-index="13" aria-label="Kép nagyítása: Téli Mikulás-sapkás teniszedzés">
+          <img src="assets/gallery/gallery-14.jpg" alt="Mikulás-sapkás téli teniszedzés a fedett csarnokban" loading="lazy" />
+        </button>
+      </div>
+
+      <div class="container">
+        <div class="gallery__footer">
+          <div class="gallery__progress" aria-hidden="true">
+            <div class="gallery__progress-bar" id="galleryProgress"></div>
+          </div>
+          <span class="gallery__hint">Kattints bármelyik képre a nagyításhoz</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: KAPCSOLAT (MATCHING REFERENCE SCREENSHOT)
     ========================================================= -->
     <section class="section section--ivory contact" id="kapcsolat">
       <div class="container contact__container">
@@ -490,6 +577,25 @@
       </div>
     </div>
   </footer>
+
+  <!-- Minimalist Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Nagyított fotó" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Bezárás">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </svg>
+    </button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Előző kép">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M5 12L11 6M5 12L11 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox__stage">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption class="lightbox__counter" id="lightboxCounter">01 / 14</figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Következő kép">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
 
   <script src="script.js"></script>
 </body>
