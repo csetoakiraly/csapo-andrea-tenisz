@@ -76,7 +76,7 @@
       <nav class="nav-links" aria-label="Fő navigáció">
         <a href="#rolam" class="nav-link">Rólam</a>
         <a href="#modszer" class="nav-link">Pályatérkép</a>
-        <a href="#edzesek" class="nav-link">Edzések</a>
+        <a href="#edzesek" class="nav-link">Edzések &amp; Árak</a>
         <a href="#elmeny" class="nav-link">Folyamat</a>
         <a href="#velemenyek" class="nav-link">Vélemények</a>
       </nav>
@@ -101,7 +101,7 @@
       <nav class="mobile-drawer__nav">
         <a href="#rolam" class="mobile-drawer__link"><span>01</span> Rólam</a>
         <a href="#modszer" class="mobile-drawer__link"><span>02</span> Pályatérkép</a>
-        <a href="#edzesek" class="mobile-drawer__link"><span>03</span> Edzéstípusok</a>
+        <a href="#edzesek" class="mobile-drawer__link"><span>03</span> Edzések &amp; Árak</a>
         <a href="#elmeny" class="mobile-drawer__link"><span>04</span> Első edzés</a>
         <a href="#velemenyek" class="mobile-drawer__link"><span>05</span> Vélemények</a>
         <a href="#kapcsolat" class="mobile-drawer__link mobile-drawer__link--accent"><span>06</span> Próbaedzés foglalás</a>
@@ -511,7 +511,7 @@
             <div class="section-tag reveal">
               <span class="section-tag__num">SET 03</span>
               <span class="section-tag__line"></span>
-              <span class="section-tag__label">EDZÉSTÍPUSOK</span>
+              <span class="section-tag__label">ANDI TENISZ · ÁRLISTA &amp; EDZÉSEK</span>
             </div>
             <h2 class="section-title reveal">
               Válaszd a hozzád illő <em>játékformát.</em>
@@ -570,10 +570,10 @@
 
               <div class="program-card__footer spotlight__footer">
                 <div class="program-card__price">
-                  <span>Technikai fejlesztés</span>
-                  <strong>Precíz ismétlés · Végig edzővel</strong>
+                  <span>Egyéni edzés adogatógéppel · 60 perc</span>
+                  <strong class="spotlight__price-val">8 000 Ft <small>/ alkalom (+ pályadíj)</small></strong>
                 </div>
-                <a href="#kapcsolat" class="card-cta card-cta--lime" data-select-program="Adogatógépes oktatás" data-cursor="KIPRÓBÁLOM">
+                <a href="#kapcsolat" class="card-cta card-cta--lime" data-select-program="Adogatógépes oktatás" data-cursor="8 000 FT">
                   <span>Kipróbálom az adogatógépet</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </a>
@@ -629,8 +629,8 @@
               </div>
             </div>
           </article>
-          <!-- Card 1 -->
-          <article class="program-card tilt-card reveal" data-category="individual" data-cursor="RÉSZLETEK">
+          <!-- Card 1: Egyéni teniszoktatás (60 perc) -->
+          <article class="program-card tilt-card reveal" data-category="individual" data-cursor="7 000 FT-TÓL">
             <div class="program-card__glare"></div>
             <div class="program-card__head">
               <span class="score-chip">15 — 0</span>
@@ -640,15 +640,20 @@
             <p class="program-card__desc">
               A leggyorsabb fejlődési út: teljes figyelem, azonnali technikai visszajelzés és a saját tempódra szabott gyakorlatok.
             </p>
-            <ul class="program-card__features">
-              <li>1-az-1-ben személyre szabott fókusz</li>
-              <li>Kezdőtől a haladó szintig</li>
-              <li>Rugalmas időpont-egyeztetés</li>
-            </ul>
+            <div class="price-rows" aria-label="Egyéni oktatás árai">
+              <div class="price-row">
+                <span>Egyéni edzés</span>
+                <strong>7 000 Ft</strong>
+              </div>
+              <div class="price-row">
+                <span>Egyéni edzés adogatógéppel</span>
+                <strong>8 000 Ft</strong>
+              </div>
+            </div>
             <div class="program-card__footer">
               <div class="program-card__price">
-                <span>Teszt ár / alkalom</span>
-                <strong>Egyéni megállapodás</strong>
+                <span>Oktatási díj / 60 perc</span>
+                <strong>+ külön pályadíj</strong>
               </div>
               <a href="#kapcsolat" class="card-cta" data-select-program="Egyéni oktatás">
                 <span>Érdeklődöm</span>
@@ -657,56 +662,74 @@
             </div>
           </article>
 
-          <!-- Card 2 -->
-          <article class="program-card tilt-card reveal" style="--reveal-delay: 0.1s" data-category="group" data-cursor="RÉSZLETEK">
+          <!-- Card 2: Felnőtt csoportos oktatás -->
+          <article class="program-card tilt-card reveal" style="--reveal-delay: 0.1s" data-category="group" data-cursor="8 000 FT / FŐ">
             <div class="program-card__glare"></div>
             <div class="program-card__head">
               <span class="score-chip">30 — 0</span>
-              <span class="program-card__duration">60 / 90 PERC</span>
+              <span class="program-card__duration">2 – 4 FŐ</span>
             </div>
-            <h3 class="program-card__title">Páros &amp; Kiscsoportos</h3>
+            <h3 class="program-card__title">Felnőtt csoportos oktatás</h3>
             <p class="program-card__desc">
-              2–4 fős, lendületes edzések barátoknak, pároknak vagy hasonló tudásszintű játékosoknak — sok éles labdamenettel.
+              Lendületes, motiváló edzések barátoknak, pároknak vagy hasonló tudásszintű játékosoknak — sok közös játékkal és éles labdamenettel.
             </p>
+            <div class="price-rows" aria-label="Felnőtt csoportos oktatás ára">
+              <div class="price-row price-row--highlight">
+                <span>2–4 fő esetén</span>
+                <strong>8 000 Ft / fő / alkalom</strong>
+              </div>
+            </div>
             <ul class="program-card__features">
-              <li>Pörgős, motiváló közösségi hangulat</li>
-              <li>Páros taktika és játékszituációk</li>
-              <li>Kedvezőbb költség megosztva</li>
+              <li>Pörgős, jó hangulatú közös sportolás</li>
+              <li>Pályadíj a résztvevők között megosztva</li>
             </ul>
             <div class="program-card__footer">
               <div class="program-card__price">
-                <span>Létszám</span>
+                <span>Felnőtt kiscsoport</span>
                 <strong>2 – 4 fő / pálya</strong>
               </div>
-              <a href="#kapcsolat" class="card-cta" data-select-program="Páros / Kiscsoportos">
+              <a href="#kapcsolat" class="card-cta" data-select-program="Felnőtt csoportos">
                 <span>Érdeklődöm</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
             </div>
           </article>
 
-          <!-- Card 3 -->
-          <article class="program-card tilt-card reveal" style="--reveal-delay: 0.18s" data-category="group" data-cursor="RÉSZLETEK">
+          <!-- Card 3: Gyermek csoportos oktatás -->
+          <article class="program-card tilt-card reveal" style="--reveal-delay: 0.18s" data-category="group" data-cursor="2 500 FT-TÓL">
             <div class="program-card__glare"></div>
             <div class="program-card__head">
               <span class="score-chip">40 — 0</span>
-              <span class="program-card__duration">60 PERC</span>
+              <span class="program-card__duration">2 – 6 FŐ</span>
             </div>
-            <h3 class="program-card__title">Gyermek &amp; Junior</h3>
+            <h3 class="program-card__title">Gyermek csoportos oktatás</h3>
             <p class="program-card__desc">
-              Játékos alapozás gyermekeknek és fiataloknak: mozgáskoordináció, labdaérzék, kitartás és örömteli sikerélmények.
+              Játékos alapozás gyermekeknek és fiataloknak: mozgáskoordináció, labdaérzék, kitartás és örömteli sikerélmények kiscsoportban.
             </p>
-            <ul class="program-card__features">
-              <li>Korosztályhoz igazított labdák és pálya</li>
-              <li>Türelmes, támogató pedagógiai szemlélet</li>
-              <li>Egyéni vagy 2–4 fős kiscsoportban</li>
-            </ul>
+            <div class="tier-grid" aria-label="Gyermek csoportos oktatás létszámfüggő árai">
+              <div class="tier-item">
+                <span>2 fő</span>
+                <strong>4 000 Ft / fő</strong>
+              </div>
+              <div class="tier-item">
+                <span>3 fő</span>
+                <strong>3 500 Ft / fő</strong>
+              </div>
+              <div class="tier-item">
+                <span>4 fő</span>
+                <strong>3 000 Ft / fő</strong>
+              </div>
+              <div class="tier-item">
+                <span>5–6 fő</span>
+                <strong>2 500 Ft / fő</strong>
+              </div>
+            </div>
             <div class="program-card__footer">
               <div class="program-card__price">
-                <span>Ajánlott korosztály</span>
-                <strong>6 – 16 éves korig</strong>
+                <span>Oktatási díj / fő</span>
+                <strong>+ megosztott pályadíj</strong>
               </div>
-              <a href="#kapcsolat" class="card-cta" data-select-program="Gyermek & Junior">
+              <a href="#kapcsolat" class="card-cta" data-select-program="Gyermek csoportos">
                 <span>Érdeklődöm</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
@@ -714,26 +737,35 @@
           </article>
 
           <!-- Card 4: Featured Dark Card — Első ütések csomag -->
-          <article class="program-card program-card--featured tilt-card reveal" style="--reveal-delay: 0.26s" data-category="starter individual" data-cursor="49.990 FT">
+          <article class="program-card program-card--featured tilt-card reveal" style="--reveal-delay: 0.26s" data-category="starter individual" data-cursor="KEZDŐ CSOMAG">
             <div class="program-card__glare"></div>
             <div class="program-card__head">
-              <span class="score-chip score-chip--lime">GAME · TÉLI SZEZON</span>
+              <span class="score-chip score-chip--lime">GAME · KEZDŐKNEK</span>
               <span class="program-card__duration">4 ALKALOM</span>
             </div>
             <h3 class="program-card__title">„Első ütések” csomag</h3>
             <p class="program-card__desc">
-              Még sosem fogtál ütőt? 4 egymásra épülő egyéni alkalom alatt megtanulod az alapütéseket és az első önálló labdameneteket.
+              Minden egyben kezdőknek: 4 egymásra épülő alkalom alatt megtanulod az alapütéseket — a pályahasználattól az adogatógépig mindent tartalmaz.
             </p>
+            <div class="season-prices" aria-label="Első ütések csomag szezonális árai">
+              <div class="season-price season-price--winter">
+                <span>Téli ár · 2027.04.01-ig</span>
+                <strong>49 990 Ft</strong>
+              </div>
+              <div class="season-price season-price--spring">
+                <span>Április 1-től</span>
+                <strong>39 990 Ft</strong>
+              </div>
+            </div>
             <ul class="program-card__features">
-              <li>4 alkalom · pályadíj, ütő és labda az árban</li>
-              <li>Nulláról a biztos labdamenetekig</li>
-              <li>Ideális kipróbáláshoz, kötöttségek nélkül</li>
+              <li>Tartalmazza a 4 oktatást és a pályahasználatot</li>
+              <li>Ütőt és labdákat is biztosítok</li>
+              <li>Az adogatógép használata is benne van</li>
             </ul>
             <div class="program-card__footer program-card__footer--priced">
               <div class="program-card__price">
-                <span>Csomagár (4 alkalom)</span>
-                <strong class="program-card__amount">49.990 Ft</strong>
-                <small class="program-card__validity">Pályadíj, ütő és labda benne van · Érvényes a téli szezonban, 2027.04.01-ig</small>
+                <span>Mindent tartalmazó csomag</span>
+                <small class="program-card__validity">Külön pályadíj nélkül · 4 alkalom</small>
               </div>
               <a href="#kapcsolat" class="card-cta card-cta--lime" data-select-program="Első ütések csomag">
                 <span>Kipróbálom</span>
@@ -741,6 +773,74 @@
               </a>
             </div>
           </article>
+        </div>
+
+        <!-- Edzésbérletek & Pályadíj Info Grid -->
+        <div class="pricing-extras">
+          <!-- Edzésbérletek -->
+          <div class="extra-card extra-card--passes reveal">
+            <div class="extra-card__head">
+              <span class="score-chip score-chip--lime">EDZÉSBÉRLETEK</span>
+              <span class="extra-card__tag">RENDSZERES JÁTÉKHOZ</span>
+            </div>
+            <h3 class="extra-card__title">Edzésbérletek</h3>
+            <p class="extra-card__desc">
+              Tervezz előre és spórolj az alkalmakon: választhatsz 5 vagy 10 alkalmas bérletet a folyamatos fejlődéshez.
+            </p>
+            <div class="pass-list">
+              <div class="pass-item">
+                <div>
+                  <strong>5 alkalmas bérlet</strong>
+                  <span>6 600 Ft / alkalom</span>
+                </div>
+                <span class="pass-item__price">33 000 Ft</span>
+              </div>
+              <div class="pass-item">
+                <div>
+                  <strong>10 alkalmas bérlet</strong>
+                  <span>6 500 Ft / alkalom</span>
+                </div>
+                <span class="pass-item__price">65 000 Ft</span>
+              </div>
+            </div>
+            <a href="#kapcsolat" class="card-cta card-cta--lime extra-card__cta" data-select-program="Edzésbérlet (5 / 10 alkalom)">
+              <span>Bérletet választok</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <!-- Pályadíj – külön fizetendő -->
+          <div class="extra-card extra-card--court reveal" style="--reveal-delay: 0.12s">
+            <div class="extra-card__head">
+              <span class="score-chip">PÁLYADÍJ</span>
+              <span class="extra-card__tag extra-card__tag--dark">KÜLÖN FIZETENDŐ</span>
+            </div>
+            <h3 class="extra-card__title">Pályadíj – külön fizetendő</h3>
+            <p class="extra-card__desc">
+              A pályadíj az oktatási díjon felül fizetendő, csoportos edzésnél a résztvevők között megosztva.
+            </p>
+            <div class="court-fee-list">
+              <div class="court-fee-item">
+                <span>Téli pályadíj</span>
+                <strong>7 000 Ft / alkalom</strong>
+              </div>
+              <div class="court-fee-item">
+                <span>Nyári pályadíj</span>
+                <strong>4 000 Ft / alkalom</strong>
+              </div>
+            </div>
+            <div class="extra-card__note">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Az „Első ütések” csomag ára a pályahasználatot már magában foglalja.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ANDI TENISZ Signature Motto Strip -->
+        <div class="andi-motto reveal">
+          <span class="andi-motto__brand">ANDI TENISZ</span>
+          <span class="andi-motto__divider" aria-hidden="true"></span>
+          <p class="andi-motto__text">Fejlődj, játssz, élvezd a teniszt!</p>
         </div>
       </div>
     </section>
@@ -961,9 +1061,10 @@
               <div class="choice-pills" data-choice-group="program">
                 <button type="button" class="choice-pill is-selected" data-value="Egyéni oktatás">Egyéni oktatás</button>
                 <button type="button" class="choice-pill" data-value="Adogatógépes oktatás">Adogatógépes oktatás</button>
-                <button type="button" class="choice-pill" data-value="Páros / Kiscsoportos">Páros / Csoportos</button>
-                <button type="button" class="choice-pill" data-value="Gyermek & Junior">Gyermek &amp; Junior</button>
+                <button type="button" class="choice-pill" data-value="Felnőtt csoportos">Felnőtt csoportos</button>
+                <button type="button" class="choice-pill" data-value="Gyermek csoportos">Gyermek csoportos</button>
                 <button type="button" class="choice-pill" data-value="Első ütések csomag">Első ütések csomag</button>
+                <button type="button" class="choice-pill" data-value="Edzésbérlet (5 / 10 alkalom)">Edzésbérlet (5 / 10 alk.)</button>
               </div>
               <input type="hidden" name="program" id="inputProgram" value="Egyéni oktatás" />
             </div>
@@ -1027,7 +1128,7 @@
         <nav class="footer__nav" aria-label="Lábléc navigáció">
           <a href="#rolam">Rólam</a>
           <a href="#modszer">Pályatérkép</a>
-          <a href="#edzesek">Edzések</a>
+          <a href="#edzesek">Edzések &amp; Árak</a>
           <a href="#velemenyek">Vélemények</a>
           <a href="#kapcsolat">Kapcsolat</a>
         </nav>
