@@ -21,6 +21,7 @@
       navPricing: 'Árlista',
       mobilePricing: 'Edzések & Árlista',
       navGallery: 'Galéria',
+      navBlog: 'Blog',
       navContact: 'Kapcsolat',
       heroEyebrow: 'ANDI TENISZ · HAJDÚSZOBOSZLÓ',
       heroTitle1: 'Tenisz Hajdúszoboszlón –',
@@ -41,8 +42,9 @@
       stat2Label: 'felnőtt női & országos múlt',
       stat3Num: 'Sportedző',
       stat3Label: 'gyermek & felnőtt oktatás',
-      pricingTag: 'ÁRLISTA',
-      pricingTitle: 'Edzések és <em>árak.</em>',
+      pricingTag: 'ÁRAK 2027',
+      pricingTitle: 'Teniszoktatás – <em>Árak 2027</em>',
+      pricingSub: 'Csapó Andrea – tenisz sportedző · Hajdúszoboszló · Egyéni és csoportos teniszoktatás gyermekeknek és felnőtteknek.',
       machineBadge: 'ÚJDONSÁG!',
       machineMeta: 'ADOGATÓGÉPES OKTATÁS',
       machineTitle: 'Adogatógépes teniszoktatás',
@@ -58,15 +60,16 @@
       speedFastLabel: 'GYORS TEMPÓ',
       card1Title: 'Egyéni teniszoktatás',
       meta60Min: '60 PERC',
-      card1Row1: 'Egyéni edzés',
-      card1Row2: 'Egyéni edzés adogatógéppel',
+      card1Row1: 'Edzői díj – 60 perc',
+      card1Row2: 'Labdagépes edzés – 60 perc',
+      card1Note: 'A pályadíj külön fizetendő.',
       card2Title: 'Felnőtt csoportos oktatás',
       meta2to4: '2–4 FŐ',
-      card2Row: '2–4 fő esetén',
-      card2Price: '8 000 Ft / fő / alkalom',
-      card2Note: 'Pályadíj a résztvevők között megosztva.',
+      card2RowSize: 'Létszám',
+      card2SizeVal: '2–4 fő',
+      card2Row: 'Edzői díj / alkalom / csoport',
+      card2Note: 'A pályadíj külön fizetendő, a résztvevők között megosztva.',
       card3Title: 'Gyermek csoportos oktatás',
-      meta2to6: '2–6 FŐ',
       tier2: '2 fő',
       tier2Price: '4 000 Ft / fő',
       tier3: '3 fő',
@@ -75,32 +78,62 @@
       tier4Price: '3 000 Ft / fő',
       tier56: '5–6 fő',
       tier56Price: '2 500 Ft / fő',
-      card4Title: '„Első ütések” csomag',
-      card4Badge: '4 ALKALOM · KEZDŐKNEK',
-      card4Winter: 'Téli ár · 2027.04.01-ig',
-      card4Spring: 'Április 1-től',
-      card4Note: 'Tartalmazza a 4 oktatást, az ütőt, a labdákat, a pályahasználatot és az adogatógép használatát.',
-      passesTitle: 'Edzésbérletek',
-      passesMeta: '5 / 10 ALKALOM',
-      pass5: '5 alkalmas bérlet',
-      pass10: '10 alkalmas bérlet',
+      card3Note: 'Az árak egy 60 perces edzésre vonatkoznak. A pályadíj külön fizetendő, és a csoportban részt vevő gyermekek között egyenlően oszlik meg.',
+      card4Title: 'Első ütések',
+      card4Sub: 'Kezdő teniszcsomag',
+      card4Badge: '2027. ÁPRILIS 1-TŐL',
+      card4Sessions: '4 alkalom · mindent tartalmaz',
+      card4Inc1: '4 alkalom teniszoktatás',
+      card4Inc2: 'Teniszütő használata',
+      card4Inc3: 'Teniszlabdák biztosítása',
+      card4Inc4: 'Pályahasználat',
+      card4Inc5: 'Labdagép használata',
+      card4Note: 'Ideális választás, ha most ismerkedsz a tenisszel, és szeretnéd megtanulni az alapokat.',
       price7000: '7 000 Ft',
       price8000: '8 000 Ft',
-      price33000: '33 000 Ft',
-      price65000: '65 000 Ft',
-      price49990: '49 990 Ft',
       price39990: '39 990 Ft',
-      courtFeeTitle: 'Pályadíj',
+      courtFeeTitle: 'Pályadíjak',
       courtFeeMeta: 'KÜLÖN FIZETENDŐ',
       courtWinter: 'Téli pályadíj',
       courtWinterPrice: '7 000 Ft / alkalom',
       courtSummer: 'Nyári pályadíj',
       courtSummerPrice: '4 000 Ft / alkalom',
-      courtFeeNote: 'A pályadíj az oktatási díjon felül fizetendő, csoportos edzésnél a résztvevők között megosztva.',
+      courtFeeNote: 'A pályadíj az edzői díjon felül fizetendő, a gyermekcsoportoknál a résztvevők között egyenlően elosztva. A pályadíj esetében kedvezményes bérletvásárlási lehetőség van.',
       galleryTag1: 'GALÉRIA',
       galleryTag2: 'EDZÉSEINK',
       galleryTitle: 'Pillanatok a <em>pályáról.</em>',
       galleryHint: 'Kattints bármelyik képre a nagyításhoz',
+      blogTag1: 'BLOG',
+      blogTag2: 'HASZNOS TIPPEK',
+      blogSectionTitle: 'Tippek a <em>pályáról.</em>',
+      blogPost1Cat: '01 · KEZDŐKNEK',
+      blogPost1Time: '2 PERC OLVASÁS',
+      blogPost1Title: 'Mit vigyek magammal az első teniszedzésre?',
+      blogPost1Excerpt: 'Most kezded a teniszt, és nem tudod, mire lesz szükséged az első edzésen? Ne aggódj! Nem kell rögtön profi felszerelést beszerezned — néhány alapvető dologgal már bátran pályára léphetsz.',
+      blogChip1: 'Sportruházat',
+      blogChip2: 'Teniszcipő',
+      blogChip3: 'Ütőt biztosítok',
+      blogChip4: 'Víz & törölköző',
+      blogChip5: 'Jó kedv',
+      blogReadMore: 'Cikk elolvasása',
+      blogPost1Intro: 'Most kezded a teniszt, és nem tudod, mire lesz szükséged az első edzésen? Ne aggódj! Nem kell rögtön profi felszerelést beszerezned. Néhány alapvető dologgal már bátran pályára léphetsz.',
+      blogItem1Title: 'Kényelmes sportruházat',
+      blogItem1Text: 'Olyan ruhát válassz, amelyben szabadon tudsz mozogni. Sportpóló, rövidnadrág vagy leggings tökéletes választás.',
+      blogItem2Title: 'Megfelelő sportcipő',
+      blogItem2Text: 'A teniszben sok az oldalirányú mozgás és az irányváltás. A legjobb választás egy megfelelő tartást biztosító teniszcipő.',
+      blogItem3Title: 'Teniszütő',
+      blogItem3Text: 'Ha még nincs saját ütőd, semmi gond! Kezdőként nem szükséges azonnal vásárolnod. Az első edzésre tudok biztosítani ütőt.',
+      blogItem4Title: 'Víz',
+      blogItem4Text: 'Mindig legyen nálad elegendő folyadék, hiszen mozgás közben fontos a hidratálás.',
+      blogItem5Title: 'Törölköző',
+      blogItem5Text: 'Egy kis törölköző jól jöhet edzés közben és után.',
+      blogItem6Title: 'Jó kedv és lelkesedés!',
+      blogItem6Text: 'Ez a legfontosabb! Nem baj, ha még nem tudod, hogyan kell helyesen fogni az ütőt, vagy elsőre nem találod el a labdát. Azért vagyunk ott, hogy együtt tanuljunk.',
+      blogExpectTitle: 'Mire számíthatsz az első edzésen?',
+      blogExpectP1: 'Megismerkedünk az ütővel, a labdával, az alapvető mozdulatokkal és a tenisz világával. Lépésről lépésre haladunk, a saját tempódban.',
+      blogExpectP2: 'Ne félj elkezdeni! Minden nagy teniszes az első ütéssel kezdte.',
+      blogExpectSign: 'Szeretettel várlak a pályán!',
+      blogContactBtn: 'Időpont-egyeztetés',
       contactTag: 'KAPCSOLAT',
       contactTitle: 'Találkozzunk a <em>pályán!</em>',
       contactLead: 'Találkozzunk a pályán, és hozzuk ki együtt a legtöbbet a játékból! <strong>Várlak szeretettel Hajdúszoboszlón</strong> — írj vagy hívj bátran időpont-egyeztetéshez!',
@@ -127,6 +160,7 @@
       navPricing: 'Pricing',
       mobilePricing: 'Lessons & Pricing',
       navGallery: 'Gallery',
+      navBlog: 'Blog',
       navContact: 'Contact',
       heroEyebrow: 'ANDI TENNIS · HAJDÚSZOBOSZLÓ',
       heroTitle1: 'Tennis in Hajdúszoboszló –',
@@ -147,8 +181,9 @@
       stat2Label: 'national & top-league career',
       stat3Num: 'Certified',
       stat3Label: 'coach for kids & adults',
-      pricingTag: 'PRICING',
-      pricingTitle: 'Lessons &amp; <em>pricing.</em>',
+      pricingTag: 'PRICING 2027',
+      pricingTitle: 'Tennis Lessons – <em>2027 Pricing</em>',
+      pricingSub: 'Andrea Csapó – Certified Tennis Coach · Hajdúszoboszló · Private and group tennis lessons for kids and adults.',
       machineBadge: 'NEW',
       machineMeta: 'BALL MACHINE SESSIONS',
       machineTitle: 'Ball Machine Training',
@@ -164,15 +199,16 @@
       speedFastLabel: 'FAST PACE',
       card1Title: 'Private Lessons',
       meta60Min: '60 MIN',
-      card1Row1: 'Private lesson',
-      card1Row2: 'Private lesson with ball machine',
+      card1Row1: 'Coaching fee – 60 min',
+      card1Row2: 'Ball machine session – 60 min',
+      card1Note: 'Court fee is paid separately.',
       card2Title: 'Adult Group Lessons',
       meta2to4: '2–4 PLAYERS',
-      card2Row: 'For 2–4 players',
-      card2Price: '8,000 HUF / player',
-      card2Note: 'Court fee is split equally among players.',
+      card2RowSize: 'Group size',
+      card2SizeVal: '2–4 players',
+      card2Row: 'Coaching fee / session / group',
+      card2Note: 'Court fee is paid separately and split among players.',
       card3Title: 'Kids Group Lessons',
-      meta2to6: '2–6 KIDS',
       tier2: '2 kids',
       tier2Price: '4,000 HUF / child',
       tier3: '3 kids',
@@ -181,32 +217,62 @@
       tier4Price: '3,000 HUF / child',
       tier56: '5–6 kids',
       tier56Price: '2,500 HUF / child',
-      card4Title: '“First Strokes” Starter Pack',
-      card4Badge: '4 SESSIONS · BEGINNERS',
-      card4Winter: 'Winter rate · until Apr 1, 2027',
-      card4Spring: 'From April 1',
-      card4Note: 'All-inclusive: 4 lessons, racquet, balls, court rental, and ball machine included.',
-      passesTitle: 'Multi-Session Passes',
-      passesMeta: '5 OR 10 LESSONS',
-      pass5: '5-lesson pass',
-      pass10: '10-lesson pass',
+      card3Note: 'Prices apply to a 60-minute session. Court fee is paid separately and shared equally among the children in the group.',
+      card4Title: 'First Strokes',
+      card4Sub: 'Beginner tennis package',
+      card4Badge: 'FROM APRIL 1, 2027',
+      card4Sessions: '4 sessions · all-inclusive',
+      card4Inc1: '4 tennis lessons',
+      card4Inc2: 'Racquet included',
+      card4Inc3: 'Tennis balls provided',
+      card4Inc4: 'Court rental included',
+      card4Inc5: 'Ball machine access',
+      card4Note: 'An ideal choice if you’re new to tennis and want to learn solid fundamentals.',
       price7000: '7,000 HUF',
       price8000: '8,000 HUF',
-      price33000: '33,000 HUF',
-      price65000: '65,000 HUF',
-      price49990: '49,990 HUF',
       price39990: '39,990 HUF',
-      courtFeeTitle: 'Court Fee',
+      courtFeeTitle: 'Court Fees',
       courtFeeMeta: 'PAID SEPARATELY',
       courtWinter: 'Winter court fee',
       courtWinterPrice: '7,000 HUF / session',
       courtSummer: 'Summer court fee',
       courtSummerPrice: '4,000 HUF / session',
-      courtFeeNote: 'Court rental is paid separately on top of coaching fees and split equally for group sessions.',
+      courtFeeNote: 'Paid in addition to coaching fees; split equally among kids in group lessons. Discounted multi-session court passes are available.',
       galleryTag1: 'GALLERY',
       galleryTag2: 'OUR SESSIONS',
       galleryTitle: 'Moments <em>on court.</em>',
       galleryHint: 'Click any photo to enlarge',
+      blogTag1: 'BLOG',
+      blogTag2: 'COURT TIPS',
+      blogSectionTitle: 'Tips from <em>the court.</em>',
+      blogPost1Cat: '01 · FOR BEGINNERS',
+      blogPost1Time: '2 MIN READ',
+      blogPost1Title: 'What should I bring to my first tennis lesson?',
+      blogPost1Excerpt: 'Just starting out and not sure what to pack for your first session? Don’t worry — you don’t need pro gear right away. A few simple essentials are all it takes to step onto the court.',
+      blogChip1: 'Sportswear',
+      blogChip2: 'Tennis shoes',
+      blogChip3: 'Racquet provided',
+      blogChip4: 'Water & towel',
+      blogChip5: 'Good energy',
+      blogReadMore: 'Read article',
+      blogPost1Intro: 'Just getting started with tennis and wondering what to bring to your very first lesson? Don’t worry! You don’t need pro equipment right away — a few simple essentials are plenty to hit the court with confidence.',
+      blogItem1Title: 'Comfortable sportswear',
+      blogItem1Text: 'Wear clothes that let you move freely. A breathable t-shirt paired with shorts or leggings is ideal.',
+      blogItem2Title: 'Supportive athletic shoes',
+      blogItem2Text: 'Tennis involves lots of lateral movement and quick changes of direction. A good pair of tennis shoes with solid side support is your best choice.',
+      blogItem3Title: 'Tennis racquet',
+      blogItem3Text: 'Don’t own a racquet yet? No problem at all! Beginners don’t need to buy one right away — I’m happy to provide one for your first session.',
+      blogItem4Title: 'Water',
+      blogItem4Text: 'Always bring plenty of water, as staying hydrated on court makes a big difference.',
+      blogItem5Title: 'Small towel',
+      blogItem5Text: 'A hand towel comes in handy both during breaks and after your session.',
+      blogItem6Title: 'Good mood & enthusiasm!',
+      blogItem6Text: 'Most important of all! Don’t worry if you aren’t sure how to hold the racquet or miss the ball at first — we’re on court to learn together.',
+      blogExpectTitle: 'What can you expect at your first lesson?',
+      blogExpectP1: 'We’ll get comfortable with the racquet, the ball, basic strokes, and the rhythm of the game — step by step, at your own pace.',
+      blogExpectP2: 'Don’t be afraid to start — every great player began with their very first swing.',
+      blogExpectSign: 'I look forward to seeing you on court!',
+      blogContactBtn: 'Book a lesson',
       contactTag: 'CONTACT',
       contactTitle: 'See you <em>on court!</em>',
       contactLead: 'Ready to step onto the court and take your game further? <strong>Come play in Hajdúszoboszló</strong> — send me an email or give me a call to book your session.',
@@ -592,6 +658,48 @@
       if (e.key === 'Escape') closeLightbox();
       if (e.key === 'ArrowRight') renderLightbox(activeLightboxIdx + 1);
       if (e.key === 'ArrowLeft') renderLightbox(activeLightboxIdx - 1);
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     5. MINIMALIST BLOG ARTICLE MODAL
+  ------------------------------------------------------------------------ */
+  const blogCardFirst = document.getElementById('blogCardFirst');
+  const articleModal = document.getElementById('articleModal');
+  const articleClose = document.getElementById('articleClose');
+  const articleContactCta = document.getElementById('articleContactCta');
+
+  if (blogCardFirst && articleModal) {
+    function openArticle() {
+      articleModal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      const scroller = articleModal.querySelector('.article-modal__scroll');
+      if (scroller) scroller.scrollTop = 0;
+    }
+
+    function closeArticle() {
+      if (articleModal.hidden) return;
+      articleModal.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    blogCardFirst.addEventListener('click', openArticle);
+    blogCardFirst.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openArticle();
+      }
+    });
+
+    if (articleClose) articleClose.addEventListener('click', closeArticle);
+    if (articleContactCta) articleContactCta.addEventListener('click', closeArticle);
+
+    articleModal.addEventListener('click', (e) => {
+      if (e.target === articleModal) closeArticle();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (!articleModal.hidden && e.key === 'Escape') closeArticle();
     });
   }
 })();
