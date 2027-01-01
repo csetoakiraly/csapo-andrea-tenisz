@@ -55,9 +55,10 @@ html {
 
 body {
   font-family: var(--font-sans);
+  font-size: 1.04rem;
   color: var(--ink-900);
   background: var(--ivory);
-  line-height: 1.68;
+  line-height: 1.7;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -164,17 +165,17 @@ button {
 }
 
 .brand__name {
-  font-size: 0.92rem;
+  font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   color: var(--white);
 }
 
 .brand__role {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.74rem;
   font-weight: 500;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.16em;
   color: var(--amber-400);
 }
 
@@ -185,9 +186,9 @@ button {
 }
 
 .nav-link {
-  font-size: 0.9rem;
+  font-size: 0.98rem;
   font-weight: 500;
-  color: rgba(250, 244, 236, 0.84);
+  color: rgba(250, 244, 236, 0.88);
   position: relative;
   padding: 4px 0;
   transition: color 0.25s ease;
@@ -235,12 +236,12 @@ button {
 
 .lang-switch__btn {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  padding: 5px 10px;
+  letter-spacing: 0.08em;
+  padding: 5px 11px;
   border-radius: 999px;
-  color: rgba(250, 244, 236, 0.72);
+  color: rgba(250, 244, 236, 0.78);
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
@@ -313,8 +314,8 @@ button {
 
 .mobile-drawer__tag {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.2em;
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
   color: var(--gold);
 }
 
@@ -326,7 +327,8 @@ button {
 
 .mobile-drawer__link {
   font-family: var(--font-serif);
-  font-size: clamp(2rem, 7.5vw, 2.6rem);
+  font-size: clamp(1.55rem, 5.5vw, 2rem);
+  font-weight: 600;
   color: var(--ivory);
   display: flex;
   align-items: baseline;
@@ -338,8 +340,8 @@ button {
 
 .mobile-drawer__link span {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: rgba(250, 244, 236, 0.48);
+  font-size: 0.82rem;
+  color: rgba(250, 244, 236, 0.56);
 }
 
 .mobile-drawer__link em {
@@ -360,9 +362,9 @@ button {
   justify-content: center;
   padding: 14px 28px;
   border-radius: 999px;
-  font-size: 0.92rem;
+  font-size: 1rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   transition: transform 0.3s var(--ease-expo), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.3s ease;
 }
 
@@ -456,26 +458,26 @@ button {
 
 .hero__eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.2em;
+  font-size: 0.84rem;
+  letter-spacing: 0.16em;
   color: var(--gold);
-  margin-bottom: 22px;
+  margin-bottom: 18px;
 }
 
 .hero__title {
   font-family: var(--font-serif);
-  font-size: clamp(2.45rem, 5.1vw, 4.55rem);
-  font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -0.02em;
+  font-size: clamp(2.05rem, 3.6vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
   color: var(--white);
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
 
 .hero__title em {
   font-style: italic;
   color: var(--gold);
-  font-weight: 400;
+  font-weight: 600;
 }
 
 .line-mask {
@@ -514,11 +516,11 @@ button {
 }
 
 .hero__lead {
-  font-size: clamp(1rem, 1.45vw, 1.14rem);
-  color: rgba(250, 244, 236, 0.86);
-  max-width: 560px;
+  font-size: clamp(1.06rem, 1.4vw, 1.18rem);
+  color: rgba(250, 244, 236, 0.9);
+  max-width: 620px;
   line-height: 1.72;
-  margin-bottom: 34px;
+  margin-bottom: 32px;
 }
 
 .hero__lead strong {
@@ -588,11 +590,11 @@ button {
   align-items: center;
   gap: 14px;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
   color: var(--navy-900);
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 .section-tag__line {
@@ -603,23 +605,23 @@ button {
 }
 
 .section-tag.section-tag--light {
-  color: rgba(250, 244, 236, 0.85);
+  color: rgba(250, 244, 236, 0.88);
 }
 
 .section-title {
   font-family: var(--font-serif);
-  font-size: clamp(2.35rem, 4.6vw, 3.6rem);
-  font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -0.015em;
+  font-size: clamp(1.8rem, 3vw, 2.45rem);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -0.01em;
   color: var(--navy-900);
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
 
 .section-title em {
   font-style: italic;
   color: var(--amber-500);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .section-title.section-title--light {
@@ -697,23 +699,23 @@ button {
 
 .portrait-badge strong {
   display: block;
-  font-size: 0.88rem;
-  line-height: 1.2;
+  font-size: 0.98rem;
+  line-height: 1.25;
 }
 
 .portrait-badge span {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.08em;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
   color: var(--gold);
 }
 
 .about__copy {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 16px;
   color: var(--ink-700);
-  font-size: 0.99rem;
+  font-size: 1.06rem;
   line-height: 1.76;
   margin-bottom: 32px;
 }
@@ -728,17 +730,17 @@ button {
 
 .stat-item__num {
   font-family: var(--font-serif);
-  font-size: clamp(1.65rem, 2.5vw, 2.15rem);
+  font-size: clamp(1.5rem, 2.1vw, 1.85rem);
   font-weight: 600;
   color: var(--navy-900);
-  line-height: 1.1;
+  line-height: 1.15;
   margin-bottom: 4px;
 }
 
 .stat-item__label {
-  font-size: 0.82rem;
+  font-size: 0.94rem;
   color: var(--ink-500);
-  line-height: 1.4;
+  line-height: 1.45;
 }
 
 /* ==========================================================================
@@ -749,21 +751,21 @@ button {
 }
 
 .pricing__sub {
-  font-size: 0.96rem;
+  font-size: 1.04rem;
   color: var(--ink-500);
-  margin-top: -12px;
-  max-width: 680px;
+  margin-top: -10px;
+  max-width: 700px;
 }
 
 .badge {
   display: inline-flex;
   align-items: center;
-  padding: 5px 12px;
+  padding: 6px 13px;
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
 }
 
 .badge--gold {
@@ -803,23 +805,23 @@ button {
 
 .spotlight-card__meta {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
-  color: rgba(250, 244, 236, 0.65);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  color: rgba(250, 244, 236, 0.72);
 }
 
 .spotlight-card__title {
   font-family: var(--font-serif);
-  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  font-size: clamp(1.55rem, 2.2vw, 1.95rem);
   font-weight: 600;
-  line-height: 1.1;
+  line-height: 1.16;
   color: var(--white);
 }
 
 .spotlight-card__desc {
-  font-size: 0.95rem;
-  line-height: 1.7;
-  color: rgba(250, 244, 236, 0.85);
+  font-size: 1.03rem;
+  line-height: 1.72;
+  color: rgba(250, 244, 236, 0.88);
 }
 
 .spotlight-card__desc strong {
@@ -829,22 +831,23 @@ button {
 
 .spotlight-card__price {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   gap: 8px;
-  padding-top: 8px;
+  padding-top: 10px;
   border-top: 1px solid rgba(250, 244, 236, 0.14);
 }
 
 .spotlight-card__amount {
   font-family: var(--font-serif);
-  font-size: clamp(1.75rem, 2.4vw, 2.15rem);
+  font-size: clamp(1.6rem, 2.2vw, 1.95rem);
   font-weight: 600;
   color: var(--gold);
 }
 
 .spotlight-card__unit {
-  font-size: 0.84rem;
-  color: rgba(250, 244, 236, 0.72);
+  font-size: 0.96rem;
+  color: rgba(250, 244, 236, 0.8);
 }
 
 /* Ball-Machine Visualizer (Midnight Navy & Gold) */
@@ -864,9 +867,9 @@ button {
   align-items: center;
   gap: 10px;
   font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.12em;
-  color: rgba(250, 244, 236, 0.68);
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  color: rgba(250, 244, 236, 0.76);
 }
 
 .machine-viz__status {
@@ -891,13 +894,13 @@ button {
 }
 
 .machine-speed-btn {
-  padding: 6px 14px;
+  padding: 7px 15px;
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
-  color: rgba(250, 244, 236, 0.82);
-  border: 1px solid rgba(250, 244, 236, 0.18);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  color: rgba(250, 244, 236, 0.86);
+  border: 1px solid rgba(250, 244, 236, 0.22);
   transition: all 0.25s ease;
 }
 
@@ -957,9 +960,9 @@ button {
 
 .price-card__head h3 {
   font-family: var(--font-serif);
-  font-size: clamp(1.55rem, 2.2vw, 1.9rem);
+  font-size: clamp(1.38rem, 1.85vw, 1.62rem);
   font-weight: 600;
-  line-height: 1.15;
+  line-height: 1.2;
   color: var(--navy-900);
 }
 
@@ -969,8 +972,8 @@ button {
 
 .price-card__sub {
   display: block;
-  font-size: 0.84rem;
-  color: rgba(250, 244, 236, 0.72);
+  font-size: 0.94rem;
+  color: rgba(250, 244, 236, 0.78);
   margin-top: 2px;
 }
 
@@ -987,33 +990,33 @@ button {
 
 .starter-price strong {
   font-family: var(--font-serif);
-  font-size: clamp(1.95rem, 2.6vw, 2.35rem);
+  font-size: clamp(1.65rem, 2.2vw, 2rem);
   font-weight: 600;
-  line-height: 1;
+  line-height: 1.05;
   color: var(--gold);
 }
 
 .starter-price span {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.1em;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(250, 244, 236, 0.76);
+  color: rgba(250, 244, 236, 0.82);
 }
 
 .starter-list {
   list-style: none;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px 14px;
+  gap: 9px 14px;
 }
 
 .starter-list li {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 0.88rem;
-  color: rgba(250, 244, 236, 0.88);
+  gap: 9px;
+  font-size: 0.98rem;
+  color: rgba(250, 244, 236, 0.92);
 }
 
 .starter-list li::before {
@@ -1061,25 +1064,25 @@ button {
 
 .court-fee-pill span {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--amber-600);
 }
 
 .court-fee-pill strong {
   font-family: var(--font-serif);
-  font-size: clamp(1.35rem, 1.9vw, 1.65rem);
+  font-size: clamp(1.35rem, 1.8vw, 1.6rem);
   font-weight: 600;
   color: var(--navy-900);
 }
 
 .price-card__meta {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   color: var(--ink-500);
 }
 
@@ -1091,7 +1094,7 @@ button {
 .price-rows {
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 10px;
 }
 
 .price-row {
@@ -1099,19 +1102,19 @@ button {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  padding: 12px 15px;
+  padding: 13px 16px;
   border-radius: 12px;
   background: var(--sand-card);
 }
 
 .price-row span {
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--ink-700);
 }
 
 .price-row strong {
   font-family: var(--font-mono);
-  font-size: 0.92rem;
+  font-size: 1.02rem;
   font-weight: 600;
   color: var(--navy-900);
   white-space: nowrap;
@@ -1143,16 +1146,16 @@ button {
 
 .tier-item span {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--amber-600);
 }
 
 .tier-item strong {
   font-family: var(--font-mono);
-  font-size: 0.92rem;
+  font-size: 1.02rem;
   font-weight: 600;
   color: var(--navy-900);
 }
@@ -1199,13 +1202,13 @@ button {
 }
 
 .price-card__note {
-  font-size: 0.85rem;
-  line-height: 1.6;
+  font-size: 0.95rem;
+  line-height: 1.65;
   color: var(--ink-500);
 }
 
 .price-card__note--light {
-  color: rgba(250, 244, 236, 0.8);
+  color: rgba(250, 244, 236, 0.85);
 }
 
 /* ==========================================================================
@@ -1236,9 +1239,9 @@ button {
 
 .gallery__counter {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
-  letter-spacing: 0.16em;
-  color: rgba(250, 244, 236, 0.72);
+  font-size: 0.86rem;
+  letter-spacing: 0.14em;
+  color: rgba(250, 244, 236, 0.8);
   margin-right: 6px;
 }
 
@@ -1351,9 +1354,9 @@ button {
 
 .gallery__hint {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  color: rgba(250, 244, 236, 0.56);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: rgba(250, 244, 236, 0.68);
 }
 
 /* Lightbox Overlay */
@@ -1402,8 +1405,8 @@ button {
 
 .lightbox__counter {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.18em;
+  font-size: 0.86rem;
+  letter-spacing: 0.16em;
   color: var(--gold);
 }
 
@@ -1529,8 +1532,8 @@ button {
   align-items: center;
   gap: 10px;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
 }
 
 .blog-card__cat {
@@ -1544,30 +1547,30 @@ button {
 
 .blog-card__title {
   font-family: var(--font-serif);
-  font-size: clamp(1.75rem, 2.7vw, 2.3rem);
+  font-size: clamp(1.48rem, 2.1vw, 1.85rem);
   font-weight: 600;
-  line-height: 1.12;
+  line-height: 1.18;
   color: var(--navy-900);
 }
 
 .blog-card__excerpt {
-  font-size: 0.96rem;
-  line-height: 1.7;
+  font-size: 1.03rem;
+  line-height: 1.72;
   color: var(--ink-700);
 }
 
 .blog-card__chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
+  gap: 8px;
   margin-top: 2px;
 }
 
 .blog-card__chips span {
   font-family: var(--font-mono);
-  font-size: 0.67rem;
-  letter-spacing: 0.06em;
-  padding: 5px 11px;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  padding: 6px 13px;
   border-radius: 999px;
   background: var(--sand-card);
   color: var(--navy-900);
@@ -1578,7 +1581,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--amber-600);
 }
@@ -1636,9 +1639,9 @@ button {
 
 .article-modal__tag {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   color: var(--amber-500);
 }
 
@@ -1666,15 +1669,15 @@ button {
 
 .article-modal__title {
   font-family: var(--font-serif);
-  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-size: clamp(1.65rem, 2.8vw, 2.15rem);
   font-weight: 600;
-  line-height: 1.1;
+  line-height: 1.16;
   color: var(--navy-900);
   margin-bottom: 16px;
 }
 
 .article-modal__intro {
-  font-size: 1.02rem;
+  font-size: 1.08rem;
   line-height: 1.74;
   color: var(--ink-700);
   margin-bottom: 16px;
@@ -1686,7 +1689,7 @@ button {
 
 .article-modal__subhead {
   font-family: var(--font-serif);
-  font-size: 1.55rem;
+  font-size: 1.45rem;
   font-weight: 600;
   color: var(--navy-900);
   margin-bottom: 16px;
@@ -1710,13 +1713,13 @@ button {
 }
 
 .article-list__num {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   background: var(--navy-900);
   color: var(--gold);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   font-weight: 600;
   display: grid;
   place-items: center;
@@ -1725,16 +1728,16 @@ button {
 
 .article-list__item h3 {
   font-family: var(--font-serif);
-  font-size: 1.35rem;
+  font-size: 1.38rem;
   font-weight: 600;
   color: var(--navy-900);
-  margin-bottom: 4px;
-  line-height: 1.2;
+  margin-bottom: 5px;
+  line-height: 1.22;
 }
 
 .article-list__item p {
-  font-size: 0.93rem;
-  line-height: 1.65;
+  font-size: 1.02rem;
+  line-height: 1.68;
   color: var(--ink-700);
 }
 
@@ -1750,20 +1753,20 @@ button {
 
 .article-callout h3 {
   font-family: var(--font-serif);
-  font-size: 1.55rem;
-  font-weight: 500;
+  font-size: 1.48rem;
+  font-weight: 600;
   color: var(--gold);
 }
 
 .article-callout p {
-  font-size: 0.94rem;
-  line-height: 1.68;
-  color: rgba(250, 244, 236, 0.86);
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: rgba(250, 244, 236, 0.9);
 }
 
 .article-callout__sign {
   font-family: var(--font-serif);
-  font-size: 1.25rem !important;
+  font-size: 1.3rem !important;
   font-style: italic;
   color: var(--white) !important;
   margin-top: 4px;
@@ -1783,11 +1786,11 @@ button {
 }
 
 .contact__lead {
-  font-size: 1.04rem;
+  font-size: 1.08rem;
   line-height: 1.75;
   color: var(--ink-700);
   margin-bottom: 34px;
-  max-width: 640px;
+  max-width: 680px;
 }
 
 .contact__lead strong {
@@ -1848,14 +1851,14 @@ button {
 
 .contact-tile__label {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   color: var(--amber-500);
 }
 
 .contact-tile__val {
-  font-size: 0.98rem;
+  font-size: 1.05rem;
   font-weight: 500;
   color: var(--navy-900);
   word-break: break-word;
@@ -1883,17 +1886,17 @@ button {
 
 .map-card__tag {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   color: var(--amber-500);
 }
 
 .map-card__title {
   font-family: var(--font-serif);
-  font-size: clamp(1.65rem, 2.5vw, 2.1rem);
+  font-size: clamp(1.42rem, 2vw, 1.72rem);
   font-weight: 600;
-  line-height: 1.12;
+  line-height: 1.16;
   color: var(--navy-900);
 }
 
@@ -1901,29 +1904,29 @@ button {
   display: flex;
   align-items: flex-start;
   gap: 9px;
-  font-size: 0.96rem;
+  font-size: 1.02rem;
   font-weight: 600;
   color: var(--navy-900);
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .map-card__address svg {
   flex-shrink: 0;
-  margin-top: 2px;
+  margin-top: 3px;
   color: var(--amber-500);
 }
 
 .map-card__note {
-  font-size: 0.86rem;
-  line-height: 1.6;
+  font-size: 0.95rem;
+  line-height: 1.62;
   color: var(--ink-500);
 }
 
 .map-card__btn {
   align-self: flex-start;
   margin-top: 6px;
-  padding: 12px 22px;
-  font-size: 0.88rem;
+  padding: 13px 24px;
+  font-size: 0.96rem;
 }
 
 .map-card__frame {
@@ -1969,9 +1972,9 @@ button {
 
 .footer__brand {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.18em;
   color: var(--gold);
   display: block;
   margin-bottom: 4px;
@@ -1979,7 +1982,7 @@ button {
 
 .footer__tagline {
   font-family: var(--font-serif);
-  font-size: 1.4rem;
+  font-size: 1.45rem;
   font-style: italic;
   color: var(--white);
 }
@@ -1989,8 +1992,8 @@ button {
   flex-wrap: wrap;
   align-items: center;
   gap: 20px;
-  font-size: 0.84rem;
-  color: rgba(250, 244, 236, 0.64);
+  font-size: 0.94rem;
+  color: rgba(250, 244, 236, 0.72);
 }
 
 .footer__top {
