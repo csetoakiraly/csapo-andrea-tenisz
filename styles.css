@@ -446,8 +446,9 @@ button {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(110deg, rgba(12, 26, 37, 0.88) 0%, rgba(19, 37, 53, 0.68) 54%, rgba(19, 37, 53, 0.42) 100%),
-    linear-gradient(180deg, rgba(12, 26, 37, 0.78) 0%, rgba(19, 37, 53, 0.36) 36%, rgba(19, 37, 53, 0.28) 72%, rgba(12, 26, 37, 0.62) 100%);
+    radial-gradient(circle at 80% 35%, rgba(204, 110, 35, 0.18), transparent 55%),
+    linear-gradient(110deg, rgba(12, 26, 37, 0.90) 0%, rgba(19, 37, 53, 0.74) 52%, rgba(19, 37, 53, 0.52) 100%),
+    linear-gradient(180deg, rgba(12, 26, 37, 0.45) 0%, transparent 32%, rgba(12, 26, 37, 0.82) 100%);
 }
 
 .hero__content {
