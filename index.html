@@ -46,6 +46,7 @@
         <a href="#rolam" class="nav-link" data-i18n="navAbout">Rólam</a>
         <a href="#arak" class="nav-link" data-i18n="navPricing">Árlista</a>
         <a href="#galeria" class="nav-link" data-i18n="navGallery">Galéria</a>
+        <a href="#hirek" class="nav-link" data-i18n="navNews">Hírek</a>
         <a href="#blog" class="nav-link" data-i18n="navBlog">Blog</a>
         <a href="#kapcsolat" class="nav-link" data-i18n="navContact">Kapcsolat</a>
       </nav>
@@ -72,8 +73,9 @@
         <a href="#rolam" class="mobile-drawer__link"><span>01</span> <em data-i18n="navAbout">Rólam</em></a>
         <a href="#arak" class="mobile-drawer__link"><span>02</span> <em data-i18n="mobilePricing">Edzések &amp; Árlista</em></a>
         <a href="#galeria" class="mobile-drawer__link"><span>03</span> <em data-i18n="navGallery">Galéria</em></a>
-        <a href="#blog" class="mobile-drawer__link"><span>04</span> <em data-i18n="navBlog">Blog</em></a>
-        <a href="#kapcsolat" class="mobile-drawer__link mobile-drawer__link--accent"><span>05</span> <em data-i18n="navContact">Kapcsolat</em></a>
+        <a href="#hirek" class="mobile-drawer__link"><span>04</span> <em data-i18n="navNews">Hírek</em></a>
+        <a href="#blog" class="mobile-drawer__link"><span>05</span> <em data-i18n="navBlog">Blog</em></a>
+        <a href="#kapcsolat" class="mobile-drawer__link mobile-drawer__link--accent"><span>06</span> <em data-i18n="navContact">Kapcsolat</em></a>
       </nav>
     </div>
   </div>
@@ -226,8 +228,8 @@
             </p>
 
             <div class="spotlight-card__price">
-              <span class="spotlight-card__amount" data-i18n="price8000">8 000 Ft</span>
-              <span class="spotlight-card__unit" data-i18n="machineUnit">/ 60 perc (+ pályadíj)</span>
+              <span class="spotlight-card__amount" data-i18n="price6000">6 000 Ft</span>
+              <span class="spotlight-card__unit" data-i18n="machineUnit">/ 60 perc · bevezető ár (+ pályadíj)</span>
             </div>
           </div>
 
@@ -291,9 +293,9 @@
                 <span data-i18n="card1Row1">Edzői díj – 60 perc</span>
                 <strong data-i18n="price7000">7 000 Ft</strong>
               </div>
-              <div class="price-row">
-                <span data-i18n="card1Row2">Labdagépes edzés – 60 perc</span>
-                <strong data-i18n="price8000">8 000 Ft</strong>
+              <div class="price-row price-row--accent">
+                <span data-i18n="card1Row2">Egyéni edzés adogatógéppel (bevezető ár)</span>
+                <strong data-i18n="price6000">6 000 Ft</strong>
               </div>
             </div>
             <p class="price-card__note" data-i18n="card1Note">A pályadíj külön fizetendő.</p>
@@ -487,7 +489,51 @@
     </section>
 
     <!-- =========================================================
-         SECTION 4: BLOG (MINIMALIST BEJEGYZÉSEK)
+         SECTION 4: HÍREK (2027 ÚJDONSÁG)
+    ========================================================= -->
+    <section class="section section--ivory news" id="hirek">
+      <div class="container">
+        <div class="blog__header">
+          <div class="section-tag reveal">
+            <span data-i18n="newsTag1">HÍREK</span>
+            <span class="section-tag__line" aria-hidden="true"></span>
+            <span data-i18n="newsTag2">AKTUÁLIS 2027</span>
+          </div>
+          <h2 class="section-title reveal" data-i18n-html="newsSectionTitle">
+            Újdonságok a <em>pályán.</em>
+          </h2>
+        </div>
+
+        <article class="blog-card blog-card--sand reveal" data-open-modal="newsModal" role="button" tabindex="0" aria-label="2027 – Újdonság a teniszoktatásban!">
+          <div class="blog-card__media">
+            <img src="assets/gallery/gallery-04.jpg" alt="Pontos labdatalálat salakpályán edzés közben" loading="lazy" />
+          </div>
+          <div class="blog-card__body">
+            <div class="blog-card__meta">
+              <span class="blog-card__cat" data-i18n="newsPost1Cat">2027 · ÚJDONSÁG</span>
+              <span class="blog-card__readtime" data-i18n="newsPost1Time">7 ELŐNY · ADOGATÓGÉP</span>
+            </div>
+            <h3 class="blog-card__title" data-i18n="newsPost1Title">2027 – Újdonság a teniszoktatásban!</h3>
+            <p class="blog-card__excerpt" data-i18n="newsPost1Excerpt">
+              Az idei évtől adogatógép is segíti az edzések hatékonyságát, még változatosabbá és célzottabbá téve a fejlődést. Nézd meg, miért olyan eredményes edzői irányítással!
+            </p>
+            <div class="blog-card__chips" aria-hidden="true">
+              <span data-i18n="newsChip1">Videóelemzés</span>
+              <span data-i18n="newsChip2">Egyenletes labdák</span>
+              <span data-i18n="newsChip3">Dinamikus beállítás</span>
+              <span data-i18n="newsChip4">Stresszmentes gyakorlás</span>
+            </div>
+            <span class="blog-card__cta">
+              <span data-i18n="newsReadMore">Teljes hír elolvasása</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: BLOG (MINIMALIST BEJEGYZÉSEK)
     ========================================================= -->
     <section class="section section--sand blog" id="blog">
       <div class="container">
@@ -502,7 +548,7 @@
           </h2>
         </div>
 
-        <article class="blog-card reveal" id="blogCardFirst" role="button" tabindex="0" aria-label="Mit vigyek magammal az első teniszedzésre?">
+        <article class="blog-card reveal" data-open-modal="articleModal" role="button" tabindex="0" aria-label="Mit vigyek magammal az első teniszedzésre?">
           <div class="blog-card__media">
             <img src="assets/gallery/gallery-11.jpg" alt="Teniszlabdák és gyakorlás a salakpályán" loading="lazy" />
           </div>
@@ -671,12 +717,105 @@
     </div>
   </footer>
 
+  <!-- Minimalist News Article Reader Modal -->
+  <div class="article-modal" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle" hidden>
+    <div class="article-modal__sheet">
+      <div class="article-modal__top">
+        <span class="article-modal__tag" data-i18n="newsPost1Cat">2027 · ÚJDONSÁG</span>
+        <button type="button" class="article-modal__close" data-close-modal aria-label="Bezárás">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="article-modal__scroll">
+        <h2 class="article-modal__title" id="newsModalTitle" data-i18n="newsPost1Title">2027 – Újdonság a teniszoktatásban!</h2>
+
+        <p class="article-modal__intro" data-i18n="newsIntro1">
+          Az idei évtől adogatógép is segíti az edzések hatékonyságát, még változatosabbá és célzottabbá téve a fejlődést.
+        </p>
+        <p class="article-modal__intro article-modal__intro--sub" data-i18n="newsIntro2">
+          Az adogatógép használata a teniszoktatás során számos előnyt kínál, különösen akkor, ha az edző aktívan jelen van és támogatja a tanulási folyamatot.
+        </p>
+
+        <h3 class="article-modal__subhead" data-i18n="newsWhyTitle">Miért hatékony az adogatógépes edzés?</h3>
+
+        <ol class="article-list">
+          <li class="article-list__item">
+            <span class="article-list__num">01</span>
+            <div>
+              <h3 data-i18n="newsItem1Title">Hibafelismerés különböző nézőpontokból</h3>
+              <p data-i18n="newsItem1Text">Edzőként lehetőségem nyílik a tanítvány technikájának megfigyelésére különböző szögekből. Így pontosabban észlelhetők az esetleges technikai hibák, amelyeket azonnal korrigálhatunk.</p>
+            </div>
+          </li>
+          <li class="article-list__item">
+            <span class="article-list__num">02</span>
+            <div>
+              <h3 data-i18n="newsItem2Title">Videóelemzés a hatékonyabb fejlesztésért</h3>
+              <p data-i18n="newsItem2Text">Az edzés során készített videófelvételek elemzése – akár pihenőidőben, akár az edzés után – lehetővé teszi a részletes technikai értékelést. A feltárt hibákat a következő edzéseken célzottan javíthatjuk.</p>
+            </div>
+          </li>
+          <li class="article-list__item">
+            <span class="article-list__num">03</span>
+            <div>
+              <h3 data-i18n="newsItem3Title">Egyenletes és kiszámíthatóan érkező labdák</h3>
+              <p data-i18n="newsItem3Text">Az adogatógép állandó sebességgel és pörgéssel képes a labdákat a kívánt helyre juttatni. Ez ideális feltételeket teremt egy-egy technikai elem ismételt és tudatos gyakorlásához.</p>
+            </div>
+          </li>
+          <li class="article-list__item">
+            <span class="article-list__num">04</span>
+            <div>
+              <h3 data-i18n="newsItem4Title">Dinamikus beállítási lehetőségek</h3>
+              <p data-i18n="newsItem4Text">A tanítvány igényeihez és tudásszintjéhez igazítva a gép működése folyamatosan módosítható. A sebesség, a pörgés és a labdák elhelyezkedése az aktuális feladatnak megfelelően állítható.</p>
+            </div>
+          </li>
+          <li class="article-list__item">
+            <span class="article-list__num">05</span>
+            <div>
+              <h3 data-i18n="newsItem5Title">Magasabb kalóriafelhasználás</h3>
+              <p data-i18n="newsItem5Text">A folyamatos mozgás, a helyezkedés és az ismételt ütések jelentős fizikai terhelést biztosítanak, hozzájárulva az erőnlét és a fittség fejlesztéséhez.</p>
+            </div>
+          </li>
+          <li class="article-list__item">
+            <span class="article-list__num">06</span>
+            <div>
+              <h3 data-i18n="newsItem6Title">Mentális állóképesség fejlesztése</h3>
+              <p data-i18n="newsItem6Text">A géppel végzett gyakorlatok fejlesztik a tanítvány koncentrációját, figyelmét és mentális kitartását.</p>
+            </div>
+          </li>
+          <li class="article-list__item">
+            <span class="article-list__num">07</span>
+            <div>
+              <h3 data-i18n="newsItem7Title">Stresszmentes tanulási környezet</h3>
+              <p data-i18n="newsItem7Text">Mivel a gép pontosan és kiszámíthatóan adagolja a labdákat, a tanítvány előre tervezhető körülmények között gyakorolhat. Az edzőnek több lehetősége van a folyamatos megfigyelésre és visszajelzésre, így teljes figyelmét a tanítvány fejlődésére fordíthatja.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="article-callout">
+          <p data-i18n="newsClosingP">
+            Az adogatógép nem helyettesíti az edzőt, hanem egy olyan hatékony eszköz, amely az edző szakmai irányításával még eredményesebbé teszi a teniszoktatást.
+          </p>
+          <p class="article-callout__sign" data-i18n="newsClosingSign">Több labda, több gyakorlás, tudatosabb fejlődés!</p>
+        </div>
+
+        <div class="article-modal__footer">
+          <a href="#kapcsolat" class="btn btn--navy" data-close-modal>
+            <span data-i18n="blogContactBtn">Időpont-egyeztetés</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Minimalist Blog Article Reader Modal -->
   <div class="article-modal" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="articleTitle" hidden>
     <div class="article-modal__sheet">
       <div class="article-modal__top">
         <span class="article-modal__tag" data-i18n="blogPost1Cat">01 · KEZDŐKNEK</span>
-        <button type="button" class="article-modal__close" id="articleClose" aria-label="Bezárás">
+        <button type="button" class="article-modal__close" data-close-modal aria-label="Bezárás">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
           </svg>
@@ -747,7 +886,7 @@
         </div>
 
         <div class="article-modal__footer">
-          <a href="#kapcsolat" class="btn btn--navy" id="articleContactCta">
+          <a href="#kapcsolat" class="btn btn--navy" data-close-modal>
             <span data-i18n="blogContactBtn">Időpont-egyeztetés</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>

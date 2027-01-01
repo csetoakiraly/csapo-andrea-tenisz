@@ -21,6 +21,7 @@
       navPricing: 'Árlista',
       mobilePricing: 'Edzések & Árlista',
       navGallery: 'Galéria',
+      navNews: 'Hírek',
       navBlog: 'Blog',
       navContact: 'Kapcsolat',
       heroEyebrow: 'ANDI TENISZ · HAJDÚSZOBOSZLÓ',
@@ -50,7 +51,7 @@
       machineTitle: 'Adogatógépes teniszoktatás',
       machineDesc1: 'Az adogatógép segítségével ugyanazt a labdát akár <strong>100 alkalommal</strong> is megütheted — mindig pontosan ugyanarra a helyre kapod. A sebességet közösen állítjuk be, így lassabb és gyorsabb tempóban is gyakorolhatsz.',
       machineDesc2: 'Ez lehetőséget ad arra, hogy alaposan megfigyeljük és javítsuk az ütőmozdulataidat. <strong>Én végig melletted leszek, figyelem a technikádat és segítek a fejlődésben!</strong>',
-      machineUnit: '/ 60 perc (+ pályadíj)',
+      machineUnit: '/ 60 perc · bevezető ár (+ pályadíj)',
       machineRepLabel: 'ISMÉTLÉS',
       speedSlow: 'Lassabb',
       speedMedium: 'Közepes',
@@ -61,7 +62,7 @@
       card1Title: 'Egyéni teniszoktatás',
       meta60Min: '60 PERC',
       card1Row1: 'Edzői díj – 60 perc',
-      card1Row2: 'Labdagépes edzés – 60 perc',
+      card1Row2: 'Egyéni edzés adogatógéppel (bevezető ár)',
       card1Note: 'A pályadíj külön fizetendő.',
       card2Title: 'Felnőtt csoportos oktatás',
       meta2to4: '2–4 FŐ',
@@ -89,6 +90,7 @@
       card4Inc4: 'Pályahasználat',
       card4Inc5: 'Labdagép használata',
       card4Note: 'Ideális választás, ha most ismerkedsz a tenisszel, és szeretnéd megtanulni az alapokat.',
+      price6000: '6 000 Ft',
       price7000: '7 000 Ft',
       price8000: '8 000 Ft',
       price39990: '39 990 Ft',
@@ -103,6 +105,37 @@
       galleryTag2: 'EDZÉSEINK',
       galleryTitle: 'Pillanatok a <em>pályáról.</em>',
       galleryHint: 'Kattints bármelyik képre a nagyításhoz',
+      newsTag1: 'HÍREK',
+      newsTag2: 'AKTUÁLIS 2027',
+      newsSectionTitle: 'Újdonságok a <em>pályán.</em>',
+      newsPost1Cat: '2027 · ÚJDONSÁG',
+      newsPost1Time: '7 ELŐNY · ADOGATÓGÉP',
+      newsPost1Title: '2027 – Újdonság a teniszoktatásban!',
+      newsPost1Excerpt: 'Az idei évtől adogatógép is segíti az edzések hatékonyságát, még változatosabbá és célzottabbá téve a fejlődést. Nézd meg, miért olyan eredményes edzői irányítással!',
+      newsChip1: 'Videóelemzés',
+      newsChip2: 'Egyenletes labdák',
+      newsChip3: 'Dinamikus beállítás',
+      newsChip4: 'Stresszmentes gyakorlás',
+      newsReadMore: 'Teljes hír elolvasása',
+      newsIntro1: 'Az idei évtől adogatógép is segíti az edzések hatékonyságát, még változatosabbá és célzottabbá téve a fejlődést.',
+      newsIntro2: 'Az adogatógép használata a teniszoktatás során számos előnyt kínál, különösen akkor, ha az edző aktívan jelen van és támogatja a tanulási folyamatot.',
+      newsWhyTitle: 'Miért hatékony az adogatógépes edzés?',
+      newsItem1Title: 'Hibafelismerés különböző nézőpontokból',
+      newsItem1Text: 'Edzőként lehetőségem nyílik a tanítvány technikájának megfigyelésére különböző szögekből. Így pontosabban észlelhetők az esetleges technikai hibák, amelyeket azonnal korrigálhatunk.',
+      newsItem2Title: 'Videóelemzés a hatékonyabb fejlesztésért',
+      newsItem2Text: 'Az edzés során készített videófelvételek elemzése – akár pihenőidőben, akár az edzés után – lehetővé teszi a részletes technikai értékelést. A feltárt hibákat a következő edzéseken célzottan javíthatjuk.',
+      newsItem3Title: 'Egyenletes és kiszámíthatóan érkező labdák',
+      newsItem3Text: 'Az adogatógép állandó sebességgel és pörgéssel képes a labdákat a kívánt helyre juttatni. Ez ideális feltételeket teremt egy-egy technikai elem ismételt és tudatos gyakorlásához.',
+      newsItem4Title: 'Dinamikus beállítási lehetőségek',
+      newsItem4Text: 'A tanítvány igényeihez és tudásszintjéhez igazítva a gép működése folyamatosan módosítható. A sebesség, a pörgés és a labdák elhelyezkedése az aktuális feladatnak megfelelően állítható.',
+      newsItem5Title: 'Magasabb kalóriafelhasználás',
+      newsItem5Text: 'A folyamatos mozgás, a helyezkedés és az ismételt ütések jelentős fizikai terhelést biztosítanak, hozzájárulva az erőnlét és a fittség fejlesztéséhez.',
+      newsItem6Title: 'Mentális állóképesség fejlesztése',
+      newsItem6Text: 'A géppel végzett gyakorlatok fejlesztik a tanítvány koncentrációját, figyelmét és mentális kitartását.',
+      newsItem7Title: 'Stresszmentes tanulási környezet',
+      newsItem7Text: 'Mivel a gép pontosan és kiszámíthatóan adagolja a labdákat, a tanítvány előre tervezhető körülmények között gyakorolhat. Az edzőnek több lehetősége van a folyamatos megfigyelésre és visszajelzésre, így teljes figyelmét a tanítvány fejlődésére fordíthatja.',
+      newsClosingP: 'Az adogatógép nem helyettesíti az edzőt, hanem egy olyan hatékony eszköz, amely az edző szakmai irányításával még eredményesebbé teszi a teniszoktatást.',
+      newsClosingSign: 'Több labda, több gyakorlás, tudatosabb fejlődés!',
       blogTag1: 'BLOG',
       blogTag2: 'HASZNOS TIPPEK',
       blogSectionTitle: 'Tippek a <em>pályáról.</em>',
@@ -160,6 +193,7 @@
       navPricing: 'Pricing',
       mobilePricing: 'Lessons & Pricing',
       navGallery: 'Gallery',
+      navNews: 'News',
       navBlog: 'Blog',
       navContact: 'Contact',
       heroEyebrow: 'ANDI TENNIS · HAJDÚSZOBOSZLÓ',
@@ -189,7 +223,7 @@
       machineTitle: 'Ball Machine Training',
       machineDesc1: 'Hit the exact same shot up to <strong>100 times in a row</strong>, fed to the same spot every time. We dial in the pace together — slower to lock in technique, or faster to sharpen rhythm and reflexes.',
       machineDesc2: 'Focused repetition makes it easy to spot small details and refine your swing. <strong>I’ll be right beside you the whole time, guiding your form and helping your game grow.</strong>',
-      machineUnit: '/ 60 min (+ court fee)',
+      machineUnit: '/ 60 min · intro rate (+ court fee)',
       machineRepLabel: 'REPS',
       speedSlow: 'Slow',
       speedMedium: 'Medium',
@@ -200,7 +234,7 @@
       card1Title: 'Private Lessons',
       meta60Min: '60 MIN',
       card1Row1: 'Coaching fee – 60 min',
-      card1Row2: 'Ball machine session – 60 min',
+      card1Row2: 'Private lesson with ball machine (intro rate)',
       card1Note: 'Court fee is paid separately.',
       card2Title: 'Adult Group Lessons',
       meta2to4: '2–4 PLAYERS',
@@ -228,6 +262,7 @@
       card4Inc4: 'Court rental included',
       card4Inc5: 'Ball machine access',
       card4Note: 'An ideal choice if you’re new to tennis and want to learn solid fundamentals.',
+      price6000: '6,000 HUF',
       price7000: '7,000 HUF',
       price8000: '8,000 HUF',
       price39990: '39,990 HUF',
@@ -242,6 +277,37 @@
       galleryTag2: 'OUR SESSIONS',
       galleryTitle: 'Moments <em>on court.</em>',
       galleryHint: 'Click any photo to enlarge',
+      newsTag1: 'NEWS',
+      newsTag2: 'NEW FOR 2027',
+      newsSectionTitle: 'Latest from <em>the court.</em>',
+      newsPost1Cat: '2027 · NEW',
+      newsPost1Time: '7 BENEFITS · BALL MACHINE',
+      newsPost1Title: '2027 – New in Our Tennis Coaching!',
+      newsPost1Excerpt: 'Starting this year, a professional ball machine elevates our lessons — making every session more dynamic, focused, and effective alongside live coaching.',
+      newsChip1: 'Video analysis',
+      newsChip2: 'Consistent feeds',
+      newsChip3: 'Custom spin & pace',
+      newsChip4: 'Stress-free focus',
+      newsReadMore: 'Read full story',
+      newsIntro1: 'Starting this year, a professional ball machine is part of our training sessions, making your progress even more varied and targeted.',
+      newsIntro2: 'Training with a ball machine offers huge advantages — especially when your coach is right beside you actively guiding every step of the learning process.',
+      newsWhyTitle: 'Why is ball-machine coaching so effective?',
+      newsItem1Title: 'Spotting details from every angle',
+      newsItem1Text: 'As a coach, I can observe your technique from multiple angles around the court — making it much easier to catch subtle mechanical issues and fix them right away.',
+      newsItem2Title: 'Video analysis for sharper progress',
+      newsItem2Text: 'Reviewing short clips filmed during practice — either during water breaks or right after the session — gives clear visual feedback so we can target exact improvements next time.',
+      newsItem3Title: 'Consistent, predictable ball feeds',
+      newsItem3Text: 'The machine delivers every ball at steady speed and spin to the exact spot we choose — creating ideal conditions for deliberate, focused stroke repetition.',
+      newsItem4Title: 'Dynamic adjustments on the fly',
+      newsItem4Text: 'Pace, spin, trajectory, and placement can be adjusted continuously to match your skill level and the exact drill we are working on.',
+      newsItem5Title: 'Higher cardio & calorie burn',
+      newsItem5Text: 'Continuous footwork, recovery, and high-volume hitting deliver a great workout that boosts stamina, agility, and overall fitness.',
+      newsItem6Title: 'Stronger mental endurance',
+      newsItem6Text: 'Structured ball-machine drills sharpen focus, concentration, and mental consistency over longer rallies.',
+      newsItem7Title: 'Stress-free learning environment',
+      newsItem7Text: 'Because every ball arrives cleanly and predictably, you can practice without pressure — while I stay free to watch closely, give real-time cues, and focus 100% on your growth.',
+      newsClosingP: 'A ball machine never replaces a coach — instead, paired with expert guidance, it becomes a powerful tool that makes tennis coaching even more rewarding.',
+      newsClosingSign: 'More balls, more practice, smarter progress!',
       blogTag1: 'BLOG',
       blogTag2: 'COURT TIPS',
       blogSectionTitle: 'Tips from <em>the court.</em>',
@@ -662,44 +728,52 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. MINIMALIST BLOG ARTICLE MODAL
+     5. MINIMALIST NEWS & BLOG ARTICLE MODALS
   ------------------------------------------------------------------------ */
-  const blogCardFirst = document.getElementById('blogCardFirst');
-  const articleModal = document.getElementById('articleModal');
-  const articleClose = document.getElementById('articleClose');
-  const articleContactCta = document.getElementById('articleContactCta');
+  const articleModals = Array.from(document.querySelectorAll('.article-modal'));
 
-  if (blogCardFirst && articleModal) {
-    function openArticle() {
-      articleModal.hidden = false;
-      document.body.style.overflow = 'hidden';
-      const scroller = articleModal.querySelector('.article-modal__scroll');
-      if (scroller) scroller.scrollTop = 0;
-    }
+  function openArticleModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (!modal) return;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    const scroller = modal.querySelector('.article-modal__scroll');
+    if (scroller) scroller.scrollTop = 0;
+  }
 
-    function closeArticle() {
-      if (articleModal.hidden) return;
-      articleModal.hidden = true;
-      document.body.style.overflow = '';
-    }
-
-    blogCardFirst.addEventListener('click', openArticle);
-    blogCardFirst.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        openArticle();
+  function closeAllArticleModals() {
+    let closedAny = false;
+    articleModals.forEach((m) => {
+      if (!m.hidden) {
+        m.hidden = true;
+        closedAny = true;
       }
     });
-
-    if (articleClose) articleClose.addEventListener('click', closeArticle);
-    if (articleContactCta) articleContactCta.addEventListener('click', closeArticle);
-
-    articleModal.addEventListener('click', (e) => {
-      if (e.target === articleModal) closeArticle();
-    });
-
-    window.addEventListener('keydown', (e) => {
-      if (!articleModal.hidden && e.key === 'Escape') closeArticle();
-    });
+    if (closedAny) document.body.style.overflow = '';
   }
+
+  document.querySelectorAll('[data-open-modal]').forEach((trigger) => {
+    const targetId = trigger.dataset.openModal;
+    trigger.addEventListener('click', () => openArticleModal(targetId));
+    trigger.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openArticleModal(targetId);
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+    btn.addEventListener('click', closeAllArticleModals);
+  });
+
+  articleModals.forEach((modal) => {
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeAllArticleModals();
+    });
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeAllArticleModals();
+  });
 })();
